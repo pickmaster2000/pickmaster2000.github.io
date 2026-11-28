@@ -1,7 +1,7 @@
 {
   "week": 13,
   "season": 2026,
-  "generated_at": "2026-11-28T17:56:01.299191+00:00",
+  "generated_at": "2026-11-28T23:54:37.461799+00:00",
   "source": "ESPN public completed-game scoreboard + Yahoo spread",
   "model": "Regularized scoring with market anchoring",
   "warning": "Uncalibrated model; no injuries, weather, or multi-AI analysis. Do not interpret displayed ATS percentages as validated probabilities.",
@@ -147,22 +147,22 @@
       "data_quality": "Experimental, not backtested; injuries/weather not included"
     },
     {
-      "favorite": "Georgia",
-      "underdog": "Georgia Tech",
-      "projected_favorite_margin": 31.91,
-      "recommended_team": "Georgia Tech",
-      "estimated_edge_points": 3.59,
-      "signal": "watchlist",
-      "model": "Regularized opponent-adjusted scores, 70% market anchor",
-      "data_quality": "Experimental, not backtested; injuries/weather not included"
-    },
-    {
       "favorite": "BYU",
       "underdog": "Cincinnati",
       "projected_favorite_margin": 13.56,
       "recommended_team": "Cincinnati",
       "estimated_edge_points": 1.44,
       "signal": "weak_lean",
+      "model": "Regularized opponent-adjusted scores, 70% market anchor",
+      "data_quality": "Experimental, not backtested; injuries/weather not included"
+    },
+    {
+      "favorite": "Georgia",
+      "underdog": "Georgia Tech",
+      "projected_favorite_margin": 31.91,
+      "recommended_team": "Georgia Tech",
+      "estimated_edge_points": 3.59,
+      "signal": "watchlist",
       "model": "Regularized opponent-adjusted scores, 70% market anchor",
       "data_quality": "Experimental, not backtested; injuries/weather not included"
     },

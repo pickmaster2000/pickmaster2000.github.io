@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "week": 13,
-  "generated_at": "2026-11-28T17:56:09.630321+00:00",
+  "generated_at": "2026-11-28T23:54:41.767207+00:00",
   "status": "CHALLENGER ONLY. Not production picks. Retrospective evaluation has line-timing limitations.",
   "predictions": [
     {
@@ -145,22 +145,22 @@
       "data_quality": "Experimental challenger, no validated advantage. No injuries/weather."
     },
     {
-      "favorite": "Georgia",
-      "underdog": "Georgia Tech",
-      "projected_favorite_margin": 32.52,
-      "recommended_team": "Georgia Tech",
-      "estimated_edge_points": 2.98,
-      "signal": "watchlist",
-      "model": "Challenger: opponent-adjusted offense and defense, anchored to market",
-      "data_quality": "Experimental challenger, no validated advantage. No injuries/weather."
-    },
-    {
       "favorite": "BYU",
       "underdog": "Cincinnati",
       "projected_favorite_margin": 13.83,
       "recommended_team": "Cincinnati",
       "estimated_edge_points": 1.17,
       "signal": "weak_lean",
+      "model": "Challenger: opponent-adjusted offense and defense, anchored to market",
+      "data_quality": "Experimental challenger, no validated advantage. No injuries/weather."
+    },
+    {
+      "favorite": "Georgia",
+      "underdog": "Georgia Tech",
+      "projected_favorite_margin": 32.52,
+      "recommended_team": "Georgia Tech",
+      "estimated_edge_points": 2.98,
+      "signal": "watchlist",
       "model": "Challenger: opponent-adjusted offense and defense, anchored to market",
       "data_quality": "Experimental challenger, no validated advantage. No injuries/weather."
     },

@@ -1,7 +1,7 @@
 {
   "week": 13,
   "season": 2026,
-  "generated_at": "2026-11-28T17:56:13.546133+00:00",
+  "generated_at": "2026-11-28T23:54:43.494301+00:00",
   "experimental": true,
   "disclaimer": "Three correlated statistical predictors using ESPN public scores; NOT three independent AI services. Retrospective predictions change on reruns; evaluate only immutable prekickoff snapshots.",
   "games": [
@@ -384,10 +384,10 @@
         "favorite_pick_pct": 64,
         "underdog_pick_pct": 36,
         "espn_event_id": "401856764",
-        "kickoff_utc": "2026-11-28T20:00:00+00:00"
+        "kickoff_utc": "2026-11-28T20:10:00+00:00"
       },
       "espn_event_id": "401856764",
-      "kickoff_utc": "2026-11-28T20:00:00+00:00",
+      "kickoff_utc": "2026-11-28T20:10:00+00:00",
       "votes": [
         {
           "model": "incumbent",
@@ -571,45 +571,6 @@
     },
     {
       "game": {
-        "favorite": "Georgia",
-        "underdog": "Georgia Tech",
-        "favorite_home": true,
-        "underdog_home": false,
-        "favorite_spread": -35.5,
-        "favorite_pick_pct": 52,
-        "underdog_pick_pct": 48,
-        "espn_event_id": "401856760",
-        "kickoff_utc": "2026-11-28T20:30:00+00:00"
-      },
-      "espn_event_id": "401856760",
-      "kickoff_utc": "2026-11-28T20:30:00+00:00",
-      "votes": [
-        {
-          "model": "incumbent",
-          "pick": "Georgia Tech",
-          "canonical_pick": "georgia tech",
-          "edge_points": 3.59
-        },
-        {
-          "model": "offense_defense",
-          "pick": "Georgia Tech",
-          "canonical_pick": "georgia tech",
-          "edge_points": 2.98
-        },
-        {
-          "model": "recent_form",
-          "pick": "Georgia Tech",
-          "canonical_pick": "georgia tech",
-          "edge_points": 5.16
-        }
-      ],
-      "agreement": "3 of 3",
-      "majority_pick": "Georgia Tech",
-      "full_three_model_vote": true,
-      "unanimous": true
-    },
-    {
-      "game": {
         "favorite": "BYU",
         "underdog": "Cincinnati",
         "favorite_home": true,
@@ -644,6 +605,45 @@
       ],
       "agreement": "3 of 3",
       "majority_pick": "Cincinnati",
+      "full_three_model_vote": true,
+      "unanimous": true
+    },
+    {
+      "game": {
+        "favorite": "Georgia",
+        "underdog": "Georgia Tech",
+        "favorite_home": true,
+        "underdog_home": false,
+        "favorite_spread": -35.5,
+        "favorite_pick_pct": 52,
+        "underdog_pick_pct": 48,
+        "espn_event_id": "401856760",
+        "kickoff_utc": "2026-11-28T20:30:00+00:00"
+      },
+      "espn_event_id": "401856760",
+      "kickoff_utc": "2026-11-28T20:30:00+00:00",
+      "votes": [
+        {
+          "model": "incumbent",
+          "pick": "Georgia Tech",
+          "canonical_pick": "georgia tech",
+          "edge_points": 3.59
+        },
+        {
+          "model": "offense_defense",
+          "pick": "Georgia Tech",
+          "canonical_pick": "georgia tech",
+          "edge_points": 2.98
+        },
+        {
+          "model": "recent_form",
+          "pick": "Georgia Tech",
+          "canonical_pick": "georgia tech",
+          "edge_points": 5.16
+        }
+      ],
+      "agreement": "3 of 3",
+      "majority_pick": "Georgia Tech",
       "full_three_model_vote": true,
       "unanimous": true
     },

@@ -1,50 +1,50 @@
 {
   "season": 2026,
-  "generated_at": "2026-11-28T17:56:15.253915+00:00",
+  "generated_at": "2026-11-28T23:54:44.598823+00:00",
   "method": "First-observed pregame three-model majority on Yahoo public spread; same matched games for main and underdog baseline",
   "warning": "Correlated models; no proven benefit. Results are only first captured prekickoff snapshots; public spreads may differ from Yahoo official contest lines.",
   "total": {
     "recorded": 73,
-    "pending": 17,
+    "pending": 11,
     "unmatched": 0,
-    "decided": 56
+    "decided": 62
   },
   "models": {
     "majority": {
-      "wins": 25,
-      "losses": 30,
+      "wins": 28,
+      "losses": 33,
       "pushes": 1,
-      "win_pct_excluding_pushes": 45.5
+      "win_pct_excluding_pushes": 45.9
     },
     "incumbent": {
-      "wins": 25,
-      "losses": 30,
+      "wins": 28,
+      "losses": 33,
       "pushes": 1,
-      "win_pct_excluding_pushes": 45.5
+      "win_pct_excluding_pushes": 45.9
     },
     "offense_defense": {
-      "wins": 24,
-      "losses": 31,
+      "wins": 27,
+      "losses": 34,
       "pushes": 1,
-      "win_pct_excluding_pushes": 43.6
+      "win_pct_excluding_pushes": 44.3
     },
     "recent_form": {
-      "wins": 25,
-      "losses": 30,
+      "wins": 27,
+      "losses": 34,
       "pushes": 1,
-      "win_pct_excluding_pushes": 45.5
+      "win_pct_excluding_pushes": 44.3
     },
     "always_underdog": {
-      "wins": 28,
-      "losses": 27,
+      "wins": 30,
+      "losses": 31,
       "pushes": 1,
-      "win_pct_excluding_pushes": 50.9
+      "win_pct_excluding_pushes": 49.2
     },
     "unanimous": {
-      "wins": 18,
-      "losses": 24,
+      "wins": 20,
+      "losses": 27,
       "pushes": 0,
-      "win_pct_excluding_pushes": 42.9
+      "win_pct_excluding_pushes": 42.6
     }
   },
   "completed": [
@@ -89,6 +89,12 @@
       "event_id": "401856762",
       "agreement": "3 of 3",
       "majority_result": "losses"
+    },
+    {
+      "week": 13,
+      "event_id": "401856764",
+      "agreement": "3 of 3",
+      "majority_result": "wins"
     },
     {
       "week": 11,
@@ -165,6 +171,12 @@
     {
       "week": 12,
       "event_id": "401856872",
+      "agreement": "3 of 3",
+      "majority_result": "losses"
+    },
+    {
+      "week": 13,
+      "event_id": "401856875",
       "agreement": "3 of 3",
       "majority_result": "losses"
     },
@@ -277,6 +289,18 @@
       "majority_result": "losses"
     },
     {
+      "week": 13,
+      "event_id": "401858312",
+      "agreement": "3 of 3",
+      "majority_result": "losses"
+    },
+    {
+      "week": 13,
+      "event_id": "401858317",
+      "agreement": "3 of 3",
+      "majority_result": "wins"
+    },
+    {
       "week": 11,
       "event_id": "401858518",
       "agreement": "2 of 3",
@@ -340,6 +364,18 @@
       "week": 13,
       "event_id": "401858536",
       "agreement": "2 of 3",
+      "majority_result": "losses"
+    },
+    {
+      "week": 13,
+      "event_id": "401858540",
+      "agreement": "2 of 3",
+      "majority_result": "wins"
+    },
+    {
+      "week": 13,
+      "event_id": "401858543",
+      "agreement": "3 of 3",
       "majority_result": "losses"
     },
     {

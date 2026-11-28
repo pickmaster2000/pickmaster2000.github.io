@@ -1,36 +1,36 @@
 {
   "season": 2026,
-  "generated_at": "2026-11-28T17:56:11.685472+00:00",
+  "generated_at": "2026-11-28T23:54:42.576120+00:00",
   "status": "RETROSPECTIVE EXPLORATORY COMPARISON: NOT a real-time pregame backtest. This does not establish profitable predictive accuracy.",
   "limitation": "Historical Yahoo slate spreads may have been refreshed after kickoff; incumbent backfills may also reflect later model-code changes.",
   "models": {
     "incumbent": {
-      "wins": 98,
-      "losses": 114,
-      "pushes": 7,
-      "win_pct_excluding_pushes": 46.2,
-      "evaluated": 219
-    },
-    "challenger": {
-      "wins": 95,
+      "wins": 101,
       "losses": 117,
       "pushes": 7,
-      "win_pct_excluding_pushes": 44.8,
-      "evaluated": 219
+      "win_pct_excluding_pushes": 46.3,
+      "evaluated": 225
+    },
+    "challenger": {
+      "wins": 98,
+      "losses": 120,
+      "pushes": 7,
+      "win_pct_excluding_pushes": 45.0,
+      "evaluated": 225
     },
     "always_favorite": {
-      "wins": 98,
-      "losses": 114,
+      "wins": 102,
+      "losses": 116,
       "pushes": 7,
-      "win_pct_excluding_pushes": 46.2,
-      "evaluated": 219
+      "win_pct_excluding_pushes": 46.8,
+      "evaluated": 225
     },
     "always_underdog": {
-      "wins": 114,
-      "losses": 98,
+      "wins": 116,
+      "losses": 102,
       "pushes": 7,
-      "win_pct_excluding_pushes": 53.8,
-      "evaluated": 219
+      "win_pct_excluding_pushes": 53.2,
+      "evaluated": 225
     }
   },
   "weeks": [
@@ -72,7 +72,7 @@
     },
     {
       "week": 13,
-      "same_games_evaluated": 7
+      "same_games_evaluated": 13
     }
   ],
   "decision": "Challenger remains separate; do not replace production until independently verified prospective results warrant it."

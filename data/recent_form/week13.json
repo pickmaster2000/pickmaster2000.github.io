@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "week": 13,
-  "generated_at": "2026-11-28T17:56:13.461028+00:00",
+  "generated_at": "2026-11-28T23:54:43.421471+00:00",
   "experimental": true,
   "predictions": [
     {
@@ -131,15 +131,6 @@
       "signal": "watchlist"
     },
     {
-      "favorite": "Georgia",
-      "underdog": "Georgia Tech",
-      "recommended_team": "Georgia Tech",
-      "projected_favorite_margin": 30.34,
-      "estimated_edge_points": 5.16,
-      "model": "Third statistical challenger: last-four-game schedule-adjusted scoring",
-      "signal": "watchlist"
-    },
-    {
       "favorite": "BYU",
       "underdog": "Cincinnati",
       "recommended_team": "Cincinnati",
@@ -147,6 +138,15 @@
       "estimated_edge_points": 0.78,
       "model": "Third statistical challenger: last-four-game schedule-adjusted scoring",
       "signal": "weak_lean"
+    },
+    {
+      "favorite": "Georgia",
+      "underdog": "Georgia Tech",
+      "recommended_team": "Georgia Tech",
+      "projected_favorite_margin": 30.34,
+      "estimated_edge_points": 5.16,
+      "model": "Third statistical challenger: last-four-game schedule-adjusted scoring",
+      "signal": "watchlist"
     },
     {
       "favorite": "Michigan St.",

@@ -2,7 +2,7 @@
   "week": 13,
   "source": "Yahoo public Pick Distribution (Spread and Confidence)",
   "source_url": "https://football.fantasysports.yahoo.com/college/pickdistribution?type=sc&week=13",
-  "retrieved_at": "2026-11-28T17:55:57.211357+00:00",
+  "retrieved_at": "2026-11-28T23:54:33.490270+00:00",
   "games": [
     {
       "favorite": "Mississippi",
@@ -121,7 +121,7 @@
       "favorite_pick_pct": 64,
       "underdog_pick_pct": 36,
       "espn_event_id": "401856764",
-      "kickoff_utc": "2026-11-28T20:00:00+00:00"
+      "kickoff_utc": "2026-11-28T20:10:00+00:00"
     },
     {
       "favorite": "Virginia Tech",
@@ -168,17 +168,6 @@
       "kickoff_utc": "2026-11-28T20:30:00+00:00"
     },
     {
-      "favorite": "Georgia",
-      "underdog": "Georgia Tech",
-      "favorite_home": true,
-      "underdog_home": false,
-      "favorite_spread": -35.5,
-      "favorite_pick_pct": 52,
-      "underdog_pick_pct": 48,
-      "espn_event_id": "401856760",
-      "kickoff_utc": "2026-11-28T20:30:00+00:00"
-    },
-    {
       "favorite": "BYU",
       "underdog": "Cincinnati",
       "favorite_home": true,
@@ -187,6 +176,17 @@
       "favorite_pick_pct": 74,
       "underdog_pick_pct": 26,
       "espn_event_id": "401856876",
+      "kickoff_utc": "2026-11-28T20:30:00+00:00"
+    },
+    {
+      "favorite": "Georgia",
+      "underdog": "Georgia Tech",
+      "favorite_home": true,
+      "underdog_home": false,
+      "favorite_spread": -35.5,
+      "favorite_pick_pct": 52,
+      "underdog_pick_pct": 48,
+      "espn_event_id": "401856760",
       "kickoff_utc": "2026-11-28T20:30:00+00:00"
     },
     {
