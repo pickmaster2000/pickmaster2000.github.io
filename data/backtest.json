@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "generated_at": "2026-11-28T23:54:38.336243+00:00",
+  "generated_at": "2026-11-30T12:20:09.763814+00:00",
   "method": "Retrospective, prior-week-only model against available ESPN final scores and current public Yahoo snapshot spreads",
   "limitations": [
     "NOT a true point-in-time historical backtest. Yahoo snapshots may have been retrieved or updated after games occurred.",
@@ -9,12 +9,12 @@
     "Only games with a model pick and a unique ESPN final-score match are evaluated; small or missing samples may bias results."
   ],
   "total": {
-    "wins": 101,
-    "losses": 117,
+    "wins": 107,
+    "losses": 122,
     "pushes": 7,
-    "unmatched": 11,
-    "evaluated": 225,
-    "win_rate_excluding_pushes": 46.3
+    "unmatched": 0,
+    "evaluated": 236,
+    "win_rate_excluding_pushes": 46.7
   },
   "weeks": [
     {
@@ -109,11 +109,11 @@
     },
     {
       "week": 13,
-      "wins": 6,
-      "losses": 7,
+      "wins": 12,
+      "losses": 12,
       "pushes": 0,
-      "unmatched": 11,
-      "evaluated": 13,
+      "unmatched": 0,
+      "evaluated": 24,
       "slate_games": 25,
       "model_picks": 24
     }

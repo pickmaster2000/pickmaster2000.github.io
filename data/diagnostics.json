@@ -1,42 +1,42 @@
 {
   "season": 2026,
-  "generated_at": "2026-11-28T23:54:39.206075+00:00",
+  "generated_at": "2026-11-30T12:20:10.936125+00:00",
   "warning": "Exploratory retrospective slices; Yahoo spreads may have changed after kickoff. Baselines use exactly the same matched games. Do not optimize parameters or claim predictive advantage from these samples.",
   "groups": {
     "all": {
-      "wins": 101,
-      "losses": 117,
+      "wins": 107,
+      "losses": 122,
       "pushes": 7,
-      "count": 225,
-      "win_pct_excluding_pushes": 46.3
+      "count": 236,
+      "win_pct_excluding_pushes": 46.7
     },
     "favorite": {
-      "wins": 14,
-      "losses": 29,
+      "wins": 15,
+      "losses": 30,
       "pushes": 2,
-      "count": 45,
-      "win_pct_excluding_pushes": 32.6
+      "count": 47,
+      "win_pct_excluding_pushes": 33.3
     },
     "underdog": {
-      "wins": 87,
-      "losses": 88,
+      "wins": 92,
+      "losses": 92,
       "pushes": 5,
-      "count": 180,
-      "win_pct_excluding_pushes": 49.7
+      "count": 189,
+      "win_pct_excluding_pushes": 50.0
     },
     "home": {
-      "wins": 59,
-      "losses": 57,
+      "wins": 62,
+      "losses": 60,
       "pushes": 1,
-      "count": 117,
-      "win_pct_excluding_pushes": 50.9
+      "count": 123,
+      "win_pct_excluding_pushes": 50.8
     },
     "away": {
-      "wins": 42,
-      "losses": 60,
+      "wins": 45,
+      "losses": 62,
       "pushes": 6,
-      "count": 108,
-      "win_pct_excluding_pushes": 41.2
+      "count": 113,
+      "win_pct_excluding_pushes": 42.1
     },
     "neutral_or_unknown": {
       "wins": 0,
@@ -46,67 +46,67 @@
       "win_pct_excluding_pushes": null
     },
     "baseline_always_favorite": {
-      "wins": 102,
-      "losses": 116,
+      "wins": 107,
+      "losses": 122,
       "pushes": 7,
-      "count": 225,
-      "win_pct_excluding_pushes": 46.8
+      "count": 236,
+      "win_pct_excluding_pushes": 46.7
     },
     "baseline_always_underdog": {
-      "wins": 116,
-      "losses": 102,
+      "wins": 122,
+      "losses": 107,
       "pushes": 7,
-      "count": 225,
-      "win_pct_excluding_pushes": 53.2
+      "count": 236,
+      "win_pct_excluding_pushes": 53.3
     },
     "watchlist": {
-      "wins": 31,
-      "losses": 39,
+      "wins": 32,
+      "losses": 40,
       "pushes": 1,
-      "count": 71,
-      "win_pct_excluding_pushes": 44.3
+      "count": 73,
+      "win_pct_excluding_pushes": 44.4
     },
     "weak_lean": {
-      "wins": 70,
-      "losses": 78,
+      "wins": 75,
+      "losses": 82,
       "pushes": 6,
-      "count": 154,
-      "win_pct_excluding_pushes": 47.3
+      "count": 163,
+      "win_pct_excluding_pushes": 47.8
     },
     "spread_under_7": {
-      "wins": 51,
-      "losses": 70,
+      "wins": 52,
+      "losses": 72,
       "pushes": 2,
-      "count": 123,
-      "win_pct_excluding_pushes": 42.1
+      "count": 126,
+      "win_pct_excluding_pushes": 41.9
     },
     "spread_7_to_14": {
-      "wins": 41,
-      "losses": 32,
+      "wins": 45,
+      "losses": 33,
       "pushes": 5,
-      "count": 78,
-      "win_pct_excluding_pushes": 56.2
+      "count": 83,
+      "win_pct_excluding_pushes": 57.7
     },
     "spread_over_14": {
-      "wins": 9,
-      "losses": 15,
+      "wins": 10,
+      "losses": 17,
       "pushes": 0,
-      "count": 24,
-      "win_pct_excluding_pushes": 37.5
+      "count": 27,
+      "win_pct_excluding_pushes": 37.0
     },
     "with_public_majority": {
-      "wins": 22,
-      "losses": 32,
+      "wins": 23,
+      "losses": 33,
       "pushes": 2,
-      "count": 56,
-      "win_pct_excluding_pushes": 40.7
+      "count": 58,
+      "win_pct_excluding_pushes": 41.1
     },
     "against_public_majority": {
-      "wins": 77,
-      "losses": 85,
+      "wins": 82,
+      "losses": 89,
       "pushes": 5,
-      "count": 167,
-      "win_pct_excluding_pushes": 47.5
+      "count": 176,
+      "win_pct_excluding_pushes": 48.0
     },
     "public_tied_or_unknown": {
       "wins": 2,
@@ -155,7 +155,7 @@
     },
     {
       "week": 13,
-      "evaluated": 13
+      "evaluated": 24
     }
   ]
 }

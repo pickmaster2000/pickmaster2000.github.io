@@ -1,24 +1,24 @@
 {
   "season": 2026,
-  "generated_at": "2026-11-28T23:54:40.521320+00:00",
+  "generated_at": "2026-11-30T12:20:12.824997+00:00",
   "method": "Matched immutable Thursday-evening and Saturday-morning public Yahoo snapshots graded against Thursday public line",
   "disclaimer": "Only games with both picks before kickoff are graded. The Thursday public reference may not match the official private Yahoo group locked line; this comparison does not establish profitable predictions.",
   "totals": {
     "thursday": {
-      "wins": 24,
-      "losses": 23,
+      "wins": 30,
+      "losses": 28,
       "pushes": 2,
-      "win_pct_excluding_pushes": 51.1
+      "win_pct_excluding_pushes": 51.7
     },
     "saturday": {
-      "wins": 24,
-      "losses": 23,
+      "wins": 30,
+      "losses": 28,
       "pushes": 2,
-      "win_pct_excluding_pushes": 51.1
+      "win_pct_excluding_pushes": 51.7
     },
     "changed_picks": 0,
-    "completed_games": 49,
-    "pending": 11,
+    "completed_games": 60,
+    "pending": 0,
     "unmatched": 0
   },
   "details": [
@@ -353,6 +353,13 @@
     },
     {
       "week": 13,
+      "espn_event_id": "401858539",
+      "thursday_result": "wins",
+      "saturday_result": "wins",
+      "changed": false
+    },
+    {
+      "week": 13,
       "espn_event_id": "401858312",
       "thursday_result": "losses",
       "saturday_result": "losses",
@@ -363,6 +370,76 @@
       "espn_event_id": "401858543",
       "thursday_result": "losses",
       "saturday_result": "losses",
+      "changed": false
+    },
+    {
+      "week": 13,
+      "espn_event_id": "401856760",
+      "thursday_result": "losses",
+      "saturday_result": "losses",
+      "changed": false
+    },
+    {
+      "week": 13,
+      "espn_event_id": "401856876",
+      "thursday_result": "losses",
+      "saturday_result": "losses",
+      "changed": false
+    },
+    {
+      "week": 13,
+      "espn_event_id": "401858542",
+      "thursday_result": "losses",
+      "saturday_result": "losses",
+      "changed": false
+    },
+    {
+      "week": 13,
+      "espn_event_id": "401856763",
+      "thursday_result": "losses",
+      "saturday_result": "losses",
+      "changed": false
+    },
+    {
+      "week": 13,
+      "espn_event_id": "401856765",
+      "thursday_result": "losses",
+      "saturday_result": "losses",
+      "changed": false
+    },
+    {
+      "week": 13,
+      "espn_event_id": "401858315",
+      "thursday_result": "wins",
+      "saturday_result": "wins",
+      "changed": false
+    },
+    {
+      "week": 13,
+      "espn_event_id": "401858541",
+      "thursday_result": "wins",
+      "saturday_result": "wins",
+      "changed": false
+    },
+    {
+      "week": 13,
+      "espn_event_id": "401856757",
+      "thursday_result": "wins",
+      "saturday_result": "wins",
+      "changed": false
+    },
+    {
+      "week": 13,
+      "espn_event_id": "401856873",
+      "thursday_result": "wins",
+      "saturday_result": "wins",
+      "changed": false
+    },
+    {
+      "week": 13,
+      "espn_event_id": "401856874",
+      "thursday_result": "wins",
+      "saturday_result": "wins",
       "changed": false
     }
   ]

@@ -1,50 +1,50 @@
 {
   "season": 2026,
-  "generated_at": "2026-11-28T23:54:44.598823+00:00",
+  "generated_at": "2026-11-30T12:20:19.303757+00:00",
   "method": "First-observed pregame three-model majority on Yahoo public spread; same matched games for main and underdog baseline",
   "warning": "Correlated models; no proven benefit. Results are only first captured prekickoff snapshots; public spreads may differ from Yahoo official contest lines.",
   "total": {
     "recorded": 73,
-    "pending": 11,
+    "pending": 0,
     "unmatched": 0,
-    "decided": 62
+    "decided": 73
   },
   "models": {
     "majority": {
-      "wins": 28,
-      "losses": 33,
+      "wins": 35,
+      "losses": 37,
       "pushes": 1,
-      "win_pct_excluding_pushes": 45.9
+      "win_pct_excluding_pushes": 48.6
     },
     "incumbent": {
-      "wins": 28,
-      "losses": 33,
+      "wins": 35,
+      "losses": 37,
       "pushes": 1,
-      "win_pct_excluding_pushes": 45.9
+      "win_pct_excluding_pushes": 48.6
     },
     "offense_defense": {
-      "wins": 27,
-      "losses": 34,
+      "wins": 33,
+      "losses": 39,
       "pushes": 1,
-      "win_pct_excluding_pushes": 44.3
+      "win_pct_excluding_pushes": 45.8
     },
     "recent_form": {
-      "wins": 27,
-      "losses": 34,
+      "wins": 33,
+      "losses": 39,
       "pushes": 1,
-      "win_pct_excluding_pushes": 44.3
+      "win_pct_excluding_pushes": 45.8
     },
     "always_underdog": {
-      "wins": 30,
-      "losses": 31,
+      "wins": 36,
+      "losses": 36,
       "pushes": 1,
-      "win_pct_excluding_pushes": 49.2
+      "win_pct_excluding_pushes": 50.0
     },
     "unanimous": {
-      "wins": 20,
-      "losses": 27,
+      "wins": 24,
+      "losses": 30,
       "pushes": 0,
-      "win_pct_excluding_pushes": 42.6
+      "win_pct_excluding_pushes": 44.4
     }
   },
   "completed": [
@@ -80,7 +80,19 @@
     },
     {
       "week": 13,
+      "event_id": "401856757",
+      "agreement": "3 of 3",
+      "majority_result": "wins"
+    },
+    {
+      "week": 13,
       "event_id": "401856759",
+      "agreement": "3 of 3",
+      "majority_result": "losses"
+    },
+    {
+      "week": 13,
+      "event_id": "401856760",
       "agreement": "3 of 3",
       "majority_result": "losses"
     },
@@ -92,8 +104,20 @@
     },
     {
       "week": 13,
+      "event_id": "401856763",
+      "agreement": "2 of 3",
+      "majority_result": "losses"
+    },
+    {
+      "week": 13,
       "event_id": "401856764",
       "agreement": "3 of 3",
+      "majority_result": "wins"
+    },
+    {
+      "week": 13,
+      "event_id": "401856765",
+      "agreement": "2 of 3",
       "majority_result": "wins"
     },
     {
@@ -176,7 +200,25 @@
     },
     {
       "week": 13,
+      "event_id": "401856873",
+      "agreement": "2 of 3",
+      "majority_result": "wins"
+    },
+    {
+      "week": 13,
+      "event_id": "401856874",
+      "agreement": "3 of 3",
+      "majority_result": "wins"
+    },
+    {
+      "week": 13,
       "event_id": "401856875",
+      "agreement": "3 of 3",
+      "majority_result": "losses"
+    },
+    {
+      "week": 13,
+      "event_id": "401856876",
       "agreement": "3 of 3",
       "majority_result": "losses"
     },
@@ -296,6 +338,12 @@
     },
     {
       "week": 13,
+      "event_id": "401858315",
+      "agreement": "2 of 3",
+      "majority_result": "wins"
+    },
+    {
+      "week": 13,
       "event_id": "401858317",
       "agreement": "3 of 3",
       "majority_result": "wins"
@@ -368,9 +416,27 @@
     },
     {
       "week": 13,
+      "event_id": "401858539",
+      "agreement": "3 of 3",
+      "majority_result": "wins"
+    },
+    {
+      "week": 13,
       "event_id": "401858540",
       "agreement": "2 of 3",
       "majority_result": "wins"
+    },
+    {
+      "week": 13,
+      "event_id": "401858541",
+      "agreement": "3 of 3",
+      "majority_result": "wins"
+    },
+    {
+      "week": 13,
+      "event_id": "401858542",
+      "agreement": "3 of 3",
+      "majority_result": "losses"
     },
     {
       "week": 13,

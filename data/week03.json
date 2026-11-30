@@ -2,7 +2,7 @@
   "week": 3,
   "source": "Yahoo public Pick Distribution (Spread and Confidence)",
   "source_url": "https://football.fantasysports.yahoo.com/college/pickdistribution?type=sc&week=3",
-  "retrieved_at": "2026-11-28T23:54:25.937213+00:00",
+  "retrieved_at": "2026-11-30T12:20:01.205557+00:00",
   "games": [
     {
       "favorite": "Texas Tech",
@@ -10,8 +10,8 @@
       "favorite_home": true,
       "underdog_home": false,
       "favorite_spread": -7.5,
-      "favorite_pick_pct": 75,
-      "underdog_pick_pct": 25,
+      "favorite_pick_pct": 53,
+      "underdog_pick_pct": 47,
       "espn_event_id": "401856811",
       "kickoff_utc": "2026-09-19T00:00:00+00:00"
     },
@@ -105,8 +105,8 @@
       "favorite_home": true,
       "underdog_home": false,
       "favorite_spread": -16.5,
-      "favorite_pick_pct": 85,
-      "underdog_pick_pct": 15,
+      "favorite_pick_pct": 80,
+      "underdog_pick_pct": 20,
       "espn_event_id": "401856694",
       "kickoff_utc": "2026-09-19T19:40:00+00:00"
     },
@@ -204,8 +204,8 @@
       "favorite_home": true,
       "underdog_home": false,
       "favorite_spread": -22.5,
-      "favorite_pick_pct": 83,
-      "underdog_pick_pct": 17,
+      "favorite_pick_pct": 88,
+      "underdog_pick_pct": 12,
       "espn_event_id": "401856690",
       "kickoff_utc": "2026-09-19T23:30:00+00:00"
     },
@@ -268,8 +268,8 @@
       "favorite_home": true,
       "underdog_home": false,
       "favorite_spread": -14.0,
-      "favorite_pick_pct": 83,
-      "underdog_pick_pct": 17,
+      "favorite_pick_pct": 94,
+      "underdog_pick_pct": 6,
       "espn_event_id": "401858458",
       "kickoff_utc": "2026-09-20T03:00:00+00:00"
     }
