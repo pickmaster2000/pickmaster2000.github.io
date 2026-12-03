@@ -1,0 +1,29 @@
+{
+  "season": 2026,
+  "week": 14,
+  "captured_at": "2026-12-03T13:28:46.819155+00:00",
+  "espn_event_id": "401869533",
+  "kickoff_utc": "2026-12-05T01:00:00+00:00",
+  "game": {
+    "favorite": "Utah",
+    "underdog": "Texas Tech",
+    "favorite_home": true,
+    "underdog_home": false,
+    "favorite_spread": -2.5,
+    "favorite_pick_pct": 81,
+    "underdog_pick_pct": 19,
+    "espn_event_id": "401869533",
+    "kickoff_utc": "2026-12-05T01:00:00+00:00"
+  },
+  "prediction": {
+    "favorite": "Utah",
+    "underdog": "Texas Tech",
+    "projected_favorite_margin": 3.35,
+    "recommended_team": "Utah",
+    "estimated_edge_points": 0.85,
+    "signal": "weak_lean",
+    "model": "Regularized opponent-adjusted scores, 70% market anchor",
+    "data_quality": "Experimental, not backtested; injuries/weather not included"
+  },
+  "notice": "Immutable first observed pre-kickoff snapshot; not a guarantee line equals official Yahoo contest line."
+}

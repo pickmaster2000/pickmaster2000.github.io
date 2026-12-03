@@ -1,0 +1,44 @@
+{
+  "season": 2026,
+  "week": 14,
+  "captured_at": "2026-12-03T13:29:00.423018+00:00",
+  "game": {
+    "favorite": "Toledo",
+    "underdog": "Buffalo",
+    "favorite_home": false,
+    "underdog_home": true,
+    "favorite_spread": -7.5,
+    "favorite_pick_pct": 0,
+    "underdog_pick_pct": 0,
+    "espn_event_id": "401869536",
+    "kickoff_utc": "2026-12-05T17:00:00+00:00"
+  },
+  "espn_event_id": "401869536",
+  "kickoff_utc": "2026-12-05T17:00:00+00:00",
+  "votes": [
+    {
+      "model": "incumbent",
+      "pick": "Buffalo",
+      "canonical_pick": "buffalo",
+      "edge_points": 1.64
+    },
+    {
+      "model": "offense_defense",
+      "pick": "Buffalo",
+      "canonical_pick": "buffalo",
+      "edge_points": 1.45
+    },
+    {
+      "model": "recent_form",
+      "pick": "Buffalo",
+      "canonical_pick": "buffalo",
+      "edge_points": 3.36
+    }
+  ],
+  "agreement": "3 of 3",
+  "majority_pick": "Buffalo",
+  "full_three_model_vote": true,
+  "unanimous": true,
+  "thursday_public_reference_verified": false,
+  "warning": "First-observed live Yahoo public line, not verified official Yahoo contest line."
+}

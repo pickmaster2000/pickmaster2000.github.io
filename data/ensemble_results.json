@@ -1,11 +1,11 @@
 {
   "season": 2026,
-  "generated_at": "2026-12-01T00:03:21.922380+00:00",
+  "generated_at": "2026-12-03T13:29:04.220979+00:00",
   "method": "First-observed pregame three-model majority on Yahoo public spread; same matched games for main and underdog baseline",
   "warning": "Correlated models; no proven benefit. Results are only first captured prekickoff snapshots; public spreads may differ from Yahoo official contest lines.",
   "total": {
-    "recorded": 73,
-    "pending": 0,
+    "recorded": 80,
+    "pending": 7,
     "unmatched": 0,
     "decided": 73
   },

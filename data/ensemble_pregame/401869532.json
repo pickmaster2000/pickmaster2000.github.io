@@ -1,0 +1,44 @@
+{
+  "season": 2026,
+  "week": 14,
+  "captured_at": "2026-12-03T13:29:00.423018+00:00",
+  "game": {
+    "favorite": "UTSA",
+    "underdog": "North Texas",
+    "favorite_home": true,
+    "underdog_home": false,
+    "favorite_spread": -7.0,
+    "favorite_pick_pct": 0,
+    "underdog_pick_pct": 100,
+    "espn_event_id": "401869532",
+    "kickoff_utc": "2026-12-06T01:00:00+00:00"
+  },
+  "espn_event_id": "401869532",
+  "kickoff_utc": "2026-12-06T01:00:00+00:00",
+  "votes": [
+    {
+      "model": "incumbent",
+      "pick": "North Texas",
+      "canonical_pick": "north texas",
+      "edge_points": 2.07
+    },
+    {
+      "model": "offense_defense",
+      "pick": "North Texas",
+      "canonical_pick": "north texas",
+      "edge_points": 2.16
+    },
+    {
+      "model": "recent_form",
+      "pick": "North Texas",
+      "canonical_pick": "north texas",
+      "edge_points": 1.07
+    }
+  ],
+  "agreement": "3 of 3",
+  "majority_pick": "North Texas",
+  "full_three_model_vote": true,
+  "unanimous": true,
+  "thursday_public_reference_verified": false,
+  "warning": "First-observed live Yahoo public line, not verified official Yahoo contest line."
+}

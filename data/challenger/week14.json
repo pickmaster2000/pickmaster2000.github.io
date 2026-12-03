@@ -1,0 +1,78 @@
+{
+  "season": 2026,
+  "week": 14,
+  "generated_at": "2026-12-03T13:28:55.703470+00:00",
+  "status": "CHALLENGER ONLY. Not production picks. Retrospective evaluation has line-timing limitations.",
+  "predictions": [
+    {
+      "favorite": "Utah",
+      "underdog": "Texas Tech",
+      "projected_favorite_margin": 3.5,
+      "recommended_team": "Utah",
+      "estimated_edge_points": 1.0,
+      "signal": "weak_lean",
+      "model": "Challenger: opponent-adjusted offense and defense, anchored to market",
+      "data_quality": "Experimental challenger, no validated advantage. No injuries/weather."
+    },
+    {
+      "favorite": "Boise St.",
+      "underdog": "SDSU",
+      "projected_favorite_margin": 16.06,
+      "recommended_team": "SDSU",
+      "estimated_edge_points": 0.94,
+      "signal": "weak_lean",
+      "model": "Challenger: opponent-adjusted offense and defense, anchored to market",
+      "data_quality": "Experimental challenger, no validated advantage. No injuries/weather."
+    },
+    {
+      "favorite": "Miami (FL)",
+      "underdog": "Wake Forest",
+      "projected_favorite_margin": 2.85,
+      "recommended_team": "Wake Forest",
+      "estimated_edge_points": 0.65,
+      "signal": "weak_lean",
+      "model": "Challenger: opponent-adjusted offense and defense, anchored to market",
+      "data_quality": "Experimental challenger, no validated advantage. No injuries/weather."
+    },
+    {
+      "favorite": "Toledo",
+      "underdog": "Buffalo",
+      "projected_favorite_margin": 6.05,
+      "recommended_team": "Buffalo",
+      "estimated_edge_points": 1.45,
+      "signal": "weak_lean",
+      "model": "Challenger: opponent-adjusted offense and defense, anchored to market",
+      "data_quality": "Experimental challenger, no validated advantage. No injuries/weather."
+    },
+    {
+      "favorite": "Georgia",
+      "underdog": "Texas",
+      "projected_favorite_margin": 9.72,
+      "recommended_team": "Georgia",
+      "estimated_edge_points": 0.22,
+      "signal": "weak_lean",
+      "model": "Challenger: opponent-adjusted offense and defense, anchored to market",
+      "data_quality": "Experimental challenger, no validated advantage. No injuries/weather."
+    },
+    {
+      "favorite": "Indiana",
+      "underdog": "UCLA",
+      "projected_favorite_margin": 11.87,
+      "recommended_team": "UCLA",
+      "estimated_edge_points": 2.13,
+      "signal": "watchlist",
+      "model": "Challenger: opponent-adjusted offense and defense, anchored to market",
+      "data_quality": "Experimental challenger, no validated advantage. No injuries/weather."
+    },
+    {
+      "favorite": "UTSA",
+      "underdog": "North Texas",
+      "projected_favorite_margin": 4.84,
+      "recommended_team": "North Texas",
+      "estimated_edge_points": 2.16,
+      "signal": "watchlist",
+      "model": "Challenger: opponent-adjusted offense and defense, anchored to market",
+      "data_quality": "Experimental challenger, no validated advantage. No injuries/weather."
+    }
+  ]
+}

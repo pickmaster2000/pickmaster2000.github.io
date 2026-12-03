@@ -1,0 +1,80 @@
+{
+  "week": 14,
+  "season": 2026,
+  "generated_at": "2026-12-03T13:28:42.084811+00:00",
+  "source": "ESPN public completed-game scoreboard + Yahoo spread",
+  "model": "Regularized scoring with market anchoring",
+  "warning": "Uncalibrated model; no injuries, weather, or multi-AI analysis. Do not interpret displayed ATS percentages as validated probabilities.",
+  "predictions": [
+    {
+      "favorite": "Utah",
+      "underdog": "Texas Tech",
+      "projected_favorite_margin": 3.35,
+      "recommended_team": "Utah",
+      "estimated_edge_points": 0.85,
+      "signal": "weak_lean",
+      "model": "Regularized opponent-adjusted scores, 70% market anchor",
+      "data_quality": "Experimental, not backtested; injuries/weather not included"
+    },
+    {
+      "favorite": "Boise St.",
+      "underdog": "SDSU",
+      "projected_favorite_margin": 15.76,
+      "recommended_team": "SDSU",
+      "estimated_edge_points": 1.24,
+      "signal": "weak_lean",
+      "model": "Regularized opponent-adjusted scores, 70% market anchor",
+      "data_quality": "Experimental, not backtested; injuries/weather not included"
+    },
+    {
+      "favorite": "Miami (FL)",
+      "underdog": "Wake Forest",
+      "projected_favorite_margin": 3.03,
+      "recommended_team": "Wake Forest",
+      "estimated_edge_points": 0.47,
+      "signal": "weak_lean",
+      "model": "Regularized opponent-adjusted scores, 70% market anchor",
+      "data_quality": "Experimental, not backtested; injuries/weather not included"
+    },
+    {
+      "favorite": "Toledo",
+      "underdog": "Buffalo",
+      "projected_favorite_margin": 5.86,
+      "recommended_team": "Buffalo",
+      "estimated_edge_points": 1.64,
+      "signal": "watchlist",
+      "model": "Regularized opponent-adjusted scores, 70% market anchor",
+      "data_quality": "Experimental, not backtested; injuries/weather not included"
+    },
+    {
+      "favorite": "Georgia",
+      "underdog": "Texas",
+      "projected_favorite_margin": 9.26,
+      "recommended_team": "Texas",
+      "estimated_edge_points": 0.24,
+      "signal": "weak_lean",
+      "model": "Regularized opponent-adjusted scores, 70% market anchor",
+      "data_quality": "Experimental, not backtested; injuries/weather not included"
+    },
+    {
+      "favorite": "Indiana",
+      "underdog": "UCLA",
+      "projected_favorite_margin": 11.85,
+      "recommended_team": "UCLA",
+      "estimated_edge_points": 2.15,
+      "signal": "watchlist",
+      "model": "Regularized opponent-adjusted scores, 70% market anchor",
+      "data_quality": "Experimental, not backtested; injuries/weather not included"
+    },
+    {
+      "favorite": "UTSA",
+      "underdog": "North Texas",
+      "projected_favorite_margin": 4.93,
+      "recommended_team": "North Texas",
+      "estimated_edge_points": 2.07,
+      "signal": "watchlist",
+      "model": "Regularized opponent-adjusted scores, 70% market anchor",
+      "data_quality": "Experimental, not backtested; injuries/weather not included"
+    }
+  ]
+}

@@ -1,13 +1,13 @@
 {
   "season": 2026,
-  "generated_at": "2026-12-01T00:03:12.380055+00:00",
+  "generated_at": "2026-12-03T13:28:52.521967+00:00",
   "method": "First-captured pre-kickoff Yahoo public spread and contemporaneous model pick, scored using final ESPN results",
   "notice": "Forward-tracked evidence, NOT a claim of profitable performance. Public Yahoo lines may differ from private contest lines. Low sample sizes are unreliable.",
   "total": {
     "wins": 35,
     "losses": 37,
     "pushes": 1,
-    "pending": 0,
+    "pending": 7,
     "unmatched": 0,
     "win_pct_excluding_pushes": 48.6
   },

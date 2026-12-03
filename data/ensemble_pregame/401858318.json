@@ -1,0 +1,44 @@
+{
+  "season": 2026,
+  "week": 14,
+  "captured_at": "2026-12-03T13:29:00.423018+00:00",
+  "game": {
+    "favorite": "Miami (FL)",
+    "underdog": "Wake Forest",
+    "favorite_home": true,
+    "underdog_home": false,
+    "favorite_spread": -3.5,
+    "favorite_pick_pct": 72,
+    "underdog_pick_pct": 28,
+    "espn_event_id": "401858318",
+    "kickoff_utc": "2026-12-05T17:00:00+00:00"
+  },
+  "espn_event_id": "401858318",
+  "kickoff_utc": "2026-12-05T17:00:00+00:00",
+  "votes": [
+    {
+      "model": "incumbent",
+      "pick": "Wake Forest",
+      "canonical_pick": "wake forest",
+      "edge_points": 0.47
+    },
+    {
+      "model": "offense_defense",
+      "pick": "Wake Forest",
+      "canonical_pick": "wake forest",
+      "edge_points": 0.65
+    },
+    {
+      "model": "recent_form",
+      "pick": "Wake Forest",
+      "canonical_pick": "wake forest",
+      "edge_points": 2.47
+    }
+  ],
+  "agreement": "3 of 3",
+  "majority_pick": "Wake Forest",
+  "full_three_model_vote": true,
+  "unanimous": true,
+  "thursday_public_reference_verified": false,
+  "warning": "First-observed live Yahoo public line, not verified official Yahoo contest line."
+}

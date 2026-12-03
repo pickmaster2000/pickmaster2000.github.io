@@ -1,0 +1,44 @@
+{
+  "season": 2026,
+  "week": 14,
+  "captured_at": "2026-12-03T13:29:00.423018+00:00",
+  "game": {
+    "favorite": "Indiana",
+    "underdog": "UCLA",
+    "favorite_home": true,
+    "underdog_home": false,
+    "favorite_spread": -14.0,
+    "favorite_pick_pct": 82,
+    "underdog_pick_pct": 18,
+    "espn_event_id": "401869534",
+    "kickoff_utc": "2026-12-06T01:00:00+00:00"
+  },
+  "espn_event_id": "401869534",
+  "kickoff_utc": "2026-12-06T01:00:00+00:00",
+  "votes": [
+    {
+      "model": "incumbent",
+      "pick": "UCLA",
+      "canonical_pick": "ucla",
+      "edge_points": 2.15
+    },
+    {
+      "model": "offense_defense",
+      "pick": "UCLA",
+      "canonical_pick": "ucla",
+      "edge_points": 2.13
+    },
+    {
+      "model": "recent_form",
+      "pick": "UCLA",
+      "canonical_pick": "ucla",
+      "edge_points": 0.82
+    }
+  ],
+  "agreement": "3 of 3",
+  "majority_pick": "UCLA",
+  "full_three_model_vote": true,
+  "unanimous": true,
+  "thursday_public_reference_verified": false,
+  "warning": "First-observed live Yahoo public line, not verified official Yahoo contest line."
+}

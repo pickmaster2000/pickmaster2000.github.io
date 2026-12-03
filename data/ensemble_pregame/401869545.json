@@ -1,0 +1,44 @@
+{
+  "season": 2026,
+  "week": 14,
+  "captured_at": "2026-12-03T13:29:00.423018+00:00",
+  "game": {
+    "favorite": "Georgia",
+    "underdog": "Texas",
+    "favorite_home": true,
+    "underdog_home": false,
+    "favorite_spread": -9.5,
+    "favorite_pick_pct": 77,
+    "underdog_pick_pct": 23,
+    "espn_event_id": "401869545",
+    "kickoff_utc": "2026-12-05T21:00:00+00:00"
+  },
+  "espn_event_id": "401869545",
+  "kickoff_utc": "2026-12-05T21:00:00+00:00",
+  "votes": [
+    {
+      "model": "incumbent",
+      "pick": "Texas",
+      "canonical_pick": "texas",
+      "edge_points": 0.24
+    },
+    {
+      "model": "offense_defense",
+      "pick": "Georgia",
+      "canonical_pick": "georgia",
+      "edge_points": 0.22
+    },
+    {
+      "model": "recent_form",
+      "pick": "Texas",
+      "canonical_pick": "texas",
+      "edge_points": 0.11
+    }
+  ],
+  "agreement": "2 of 3",
+  "majority_pick": "Texas",
+  "full_three_model_vote": true,
+  "unanimous": false,
+  "thursday_public_reference_verified": false,
+  "warning": "First-observed live Yahoo public line, not verified official Yahoo contest line."
+}

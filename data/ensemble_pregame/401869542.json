@@ -1,0 +1,44 @@
+{
+  "season": 2026,
+  "week": 14,
+  "captured_at": "2026-12-03T13:29:00.423018+00:00",
+  "game": {
+    "favorite": "Boise St.",
+    "underdog": "SDSU",
+    "favorite_home": true,
+    "underdog_home": false,
+    "favorite_spread": -17.0,
+    "favorite_pick_pct": 72,
+    "underdog_pick_pct": 28,
+    "espn_event_id": "401869542",
+    "kickoff_utc": "2026-12-05T01:00:00+00:00"
+  },
+  "espn_event_id": "401869542",
+  "kickoff_utc": "2026-12-05T01:00:00+00:00",
+  "votes": [
+    {
+      "model": "incumbent",
+      "pick": "SDSU",
+      "canonical_pick": "san diego state",
+      "edge_points": 1.24
+    },
+    {
+      "model": "offense_defense",
+      "pick": "SDSU",
+      "canonical_pick": "san diego state",
+      "edge_points": 0.94
+    },
+    {
+      "model": "recent_form",
+      "pick": "SDSU",
+      "canonical_pick": "san diego state",
+      "edge_points": 4.36
+    }
+  ],
+  "agreement": "3 of 3",
+  "majority_pick": "SDSU",
+  "full_three_model_vote": true,
+  "unanimous": true,
+  "thursday_public_reference_verified": false,
+  "warning": "First-observed live Yahoo public line, not verified official Yahoo contest line."
+}

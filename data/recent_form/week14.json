@@ -1,0 +1,71 @@
+{
+  "season": 2026,
+  "week": 14,
+  "generated_at": "2026-12-03T13:29:00.359952+00:00",
+  "experimental": true,
+  "predictions": [
+    {
+      "favorite": "Utah",
+      "underdog": "Texas Tech",
+      "recommended_team": "Texas Tech",
+      "projected_favorite_margin": 2.34,
+      "estimated_edge_points": 0.16,
+      "model": "Third statistical challenger: last-four-game schedule-adjusted scoring",
+      "signal": "weak_lean"
+    },
+    {
+      "favorite": "Boise St.",
+      "underdog": "SDSU",
+      "recommended_team": "SDSU",
+      "projected_favorite_margin": 12.64,
+      "estimated_edge_points": 4.36,
+      "model": "Third statistical challenger: last-four-game schedule-adjusted scoring",
+      "signal": "watchlist"
+    },
+    {
+      "favorite": "Miami (FL)",
+      "underdog": "Wake Forest",
+      "recommended_team": "Wake Forest",
+      "projected_favorite_margin": 1.03,
+      "estimated_edge_points": 2.47,
+      "model": "Third statistical challenger: last-four-game schedule-adjusted scoring",
+      "signal": "watchlist"
+    },
+    {
+      "favorite": "Toledo",
+      "underdog": "Buffalo",
+      "recommended_team": "Buffalo",
+      "projected_favorite_margin": 4.14,
+      "estimated_edge_points": 3.36,
+      "model": "Third statistical challenger: last-four-game schedule-adjusted scoring",
+      "signal": "watchlist"
+    },
+    {
+      "favorite": "Georgia",
+      "underdog": "Texas",
+      "recommended_team": "Texas",
+      "projected_favorite_margin": 9.39,
+      "estimated_edge_points": 0.11,
+      "model": "Third statistical challenger: last-four-game schedule-adjusted scoring",
+      "signal": "weak_lean"
+    },
+    {
+      "favorite": "Indiana",
+      "underdog": "UCLA",
+      "recommended_team": "UCLA",
+      "projected_favorite_margin": 13.18,
+      "estimated_edge_points": 0.82,
+      "model": "Third statistical challenger: last-four-game schedule-adjusted scoring",
+      "signal": "weak_lean"
+    },
+    {
+      "favorite": "UTSA",
+      "underdog": "North Texas",
+      "recommended_team": "North Texas",
+      "projected_favorite_margin": 5.93,
+      "estimated_edge_points": 1.07,
+      "model": "Third statistical challenger: last-four-game schedule-adjusted scoring",
+      "signal": "weak_lean"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "season": 2026,
+  "week": 14,
+  "captured_at": "2026-12-03T13:29:00.423018+00:00",
+  "game": {
+    "favorite": "Utah",
+    "underdog": "Texas Tech",
+    "favorite_home": true,
+    "underdog_home": false,
+    "favorite_spread": -2.5,
+    "favorite_pick_pct": 81,
+    "underdog_pick_pct": 19,
+    "espn_event_id": "401869533",
+    "kickoff_utc": "2026-12-05T01:00:00+00:00"
+  },
+  "espn_event_id": "401869533",
+  "kickoff_utc": "2026-12-05T01:00:00+00:00",
+  "votes": [
+    {
+      "model": "incumbent",
+      "pick": "Utah",
+      "canonical_pick": "utah",
+      "edge_points": 0.85
+    },
+    {
+      "model": "offense_defense",
+      "pick": "Utah",
+      "canonical_pick": "utah",
+      "edge_points": 1.0
+    },
+    {
+      "model": "recent_form",
+      "pick": "Texas Tech",
+      "canonical_pick": "texas tech",
+      "edge_points": 0.16
+    }
+  ],
+  "agreement": "2 of 3",
+  "majority_pick": "Utah",
+  "full_three_model_vote": true,
+  "unanimous": false,
+  "thursday_public_reference_verified": false,
+  "warning": "First-observed live Yahoo public line, not verified official Yahoo contest line."
+}

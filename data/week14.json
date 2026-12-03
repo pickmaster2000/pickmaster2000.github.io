@@ -1,0 +1,113 @@
+{
+  "week": 14,
+  "source": "Yahoo public Pick Distribution (Spread and Confidence)",
+  "source_url": "https://football.fantasysports.yahoo.com/college/pickdistribution?type=sc&week=14",
+  "retrieved_at": "2026-12-03T13:28:34.434221+00:00",
+  "games": [
+    {
+      "favorite": "Liberty",
+      "underdog": "Jacksonville St.",
+      "favorite_home": true,
+      "underdog_home": false,
+      "favorite_spread": -13.5,
+      "favorite_pick_pct": 88,
+      "underdog_pick_pct": 12
+    },
+    {
+      "favorite": "Georgia Southern",
+      "underdog": "Louisiana Tech",
+      "favorite_home": true,
+      "underdog_home": false,
+      "favorite_spread": -2.5,
+      "favorite_pick_pct": 0,
+      "underdog_pick_pct": 0
+    },
+    {
+      "favorite": "Utah",
+      "underdog": "Texas Tech",
+      "favorite_home": true,
+      "underdog_home": false,
+      "favorite_spread": -2.5,
+      "favorite_pick_pct": 81,
+      "underdog_pick_pct": 19,
+      "espn_event_id": "401869533",
+      "kickoff_utc": "2026-12-05T01:00:00+00:00"
+    },
+    {
+      "favorite": "Boise St.",
+      "underdog": "SDSU",
+      "favorite_home": true,
+      "underdog_home": false,
+      "favorite_spread": -17.0,
+      "favorite_pick_pct": 72,
+      "underdog_pick_pct": 28,
+      "espn_event_id": "401869542",
+      "kickoff_utc": "2026-12-05T01:00:00+00:00"
+    },
+    {
+      "favorite": "New Mexico",
+      "underdog": "N. Dak. St.",
+      "favorite_home": true,
+      "underdog_home": false,
+      "favorite_spread": -7.0,
+      "favorite_pick_pct": 0,
+      "underdog_pick_pct": 0
+    },
+    {
+      "favorite": "Miami (FL)",
+      "underdog": "Wake Forest",
+      "favorite_home": true,
+      "underdog_home": false,
+      "favorite_spread": -3.5,
+      "favorite_pick_pct": 72,
+      "underdog_pick_pct": 28,
+      "espn_event_id": "401858318",
+      "kickoff_utc": "2026-12-05T17:00:00+00:00"
+    },
+    {
+      "favorite": "Toledo",
+      "underdog": "Buffalo",
+      "favorite_home": false,
+      "underdog_home": true,
+      "favorite_spread": -7.5,
+      "favorite_pick_pct": 0,
+      "underdog_pick_pct": 0,
+      "espn_event_id": "401869536",
+      "kickoff_utc": "2026-12-05T17:00:00+00:00"
+    },
+    {
+      "favorite": "Georgia",
+      "underdog": "Texas",
+      "favorite_home": true,
+      "underdog_home": false,
+      "favorite_spread": -9.5,
+      "favorite_pick_pct": 77,
+      "underdog_pick_pct": 23,
+      "espn_event_id": "401869545",
+      "kickoff_utc": "2026-12-05T21:00:00+00:00"
+    },
+    {
+      "favorite": "Indiana",
+      "underdog": "UCLA",
+      "favorite_home": true,
+      "underdog_home": false,
+      "favorite_spread": -14.0,
+      "favorite_pick_pct": 82,
+      "underdog_pick_pct": 18,
+      "espn_event_id": "401869534",
+      "kickoff_utc": "2026-12-06T01:00:00+00:00"
+    },
+    {
+      "favorite": "UTSA",
+      "underdog": "North Texas",
+      "favorite_home": true,
+      "underdog_home": false,
+      "favorite_spread": -7.0,
+      "favorite_pick_pct": 0,
+      "underdog_pick_pct": 100,
+      "espn_event_id": "401869532",
+      "kickoff_utc": "2026-12-06T01:00:00+00:00"
+    }
+  ],
+  "note": "Public pick percentages are not ATS probabilities. Public games may differ from your Yahoo group."
+}

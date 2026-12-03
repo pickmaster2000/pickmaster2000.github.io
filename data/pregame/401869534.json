@@ -1,0 +1,29 @@
+{
+  "season": 2026,
+  "week": 14,
+  "captured_at": "2026-12-03T13:28:46.819155+00:00",
+  "espn_event_id": "401869534",
+  "kickoff_utc": "2026-12-06T01:00:00+00:00",
+  "game": {
+    "favorite": "Indiana",
+    "underdog": "UCLA",
+    "favorite_home": true,
+    "underdog_home": false,
+    "favorite_spread": -14.0,
+    "favorite_pick_pct": 82,
+    "underdog_pick_pct": 18,
+    "espn_event_id": "401869534",
+    "kickoff_utc": "2026-12-06T01:00:00+00:00"
+  },
+  "prediction": {
+    "favorite": "Indiana",
+    "underdog": "UCLA",
+    "projected_favorite_margin": 11.85,
+    "recommended_team": "UCLA",
+    "estimated_edge_points": 2.15,
+    "signal": "watchlist",
+    "model": "Regularized opponent-adjusted scores, 70% market anchor",
+    "data_quality": "Experimental, not backtested; injuries/weather not included"
+  },
+  "notice": "Immutable first observed pre-kickoff snapshot; not a guarantee line equals official Yahoo contest line."
+}

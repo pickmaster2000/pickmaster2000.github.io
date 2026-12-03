@@ -1,0 +1,29 @@
+{
+  "season": 2026,
+  "week": 14,
+  "captured_at": "2026-12-03T13:28:46.819155+00:00",
+  "espn_event_id": "401858318",
+  "kickoff_utc": "2026-12-05T17:00:00+00:00",
+  "game": {
+    "favorite": "Miami (FL)",
+    "underdog": "Wake Forest",
+    "favorite_home": true,
+    "underdog_home": false,
+    "favorite_spread": -3.5,
+    "favorite_pick_pct": 72,
+    "underdog_pick_pct": 28,
+    "espn_event_id": "401858318",
+    "kickoff_utc": "2026-12-05T17:00:00+00:00"
+  },
+  "prediction": {
+    "favorite": "Miami (FL)",
+    "underdog": "Wake Forest",
+    "projected_favorite_margin": 3.03,
+    "recommended_team": "Wake Forest",
+    "estimated_edge_points": 0.47,
+    "signal": "weak_lean",
+    "model": "Regularized opponent-adjusted scores, 70% market anchor",
+    "data_quality": "Experimental, not backtested; injuries/weather not included"
+  },
+  "notice": "Immutable first observed pre-kickoff snapshot; not a guarantee line equals official Yahoo contest line."
+}
