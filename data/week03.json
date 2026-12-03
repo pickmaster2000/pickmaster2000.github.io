@@ -2,7 +2,7 @@
   "week": 3,
   "source": "Yahoo public Pick Distribution (Spread and Confidence)",
   "source_url": "https://football.fantasysports.yahoo.com/college/pickdistribution?type=sc&week=3",
-  "retrieved_at": "2026-12-03T13:28:28.292653+00:00",
+  "retrieved_at": "2026-12-03T19:10:36.563237+00:00",
   "games": [
     {
       "favorite": "Texas Tech",
@@ -10,8 +10,8 @@
       "favorite_home": true,
       "underdog_home": false,
       "favorite_spread": -7.5,
-      "favorite_pick_pct": 59,
-      "underdog_pick_pct": 41,
+      "favorite_pick_pct": 62,
+      "underdog_pick_pct": 38,
       "espn_event_id": "401856811",
       "kickoff_utc": "2026-09-19T00:00:00+00:00"
     },
@@ -21,8 +21,8 @@
       "favorite_home": true,
       "underdog_home": false,
       "favorite_spread": -4.5,
-      "favorite_pick_pct": 70,
-      "underdog_pick_pct": 30
+      "favorite_pick_pct": 71,
+      "underdog_pick_pct": 29
     },
     {
       "favorite": "Clemson",
@@ -41,8 +41,8 @@
       "favorite_home": false,
       "underdog_home": true,
       "favorite_spread": -5.5,
-      "favorite_pick_pct": 76,
-      "underdog_pick_pct": 24,
+      "favorite_pick_pct": 70,
+      "underdog_pick_pct": 30,
       "espn_event_id": "401856812",
       "kickoff_utc": "2026-09-19T16:00:00+00:00"
     },
@@ -52,8 +52,8 @@
       "favorite_home": true,
       "underdog_home": false,
       "favorite_spread": -20.5,
-      "favorite_pick_pct": 90,
-      "underdog_pick_pct": 10,
+      "favorite_pick_pct": 71,
+      "underdog_pick_pct": 29,
       "espn_event_id": "401856792",
       "kickoff_utc": "2026-09-19T16:00:00+00:00"
     },
@@ -105,8 +105,8 @@
       "favorite_home": true,
       "underdog_home": false,
       "favorite_spread": -16.5,
-      "favorite_pick_pct": 95,
-      "underdog_pick_pct": 5,
+      "favorite_pick_pct": 80,
+      "underdog_pick_pct": 20,
       "espn_event_id": "401856694",
       "kickoff_utc": "2026-09-19T19:40:00+00:00"
     },
@@ -138,8 +138,8 @@
       "favorite_home": true,
       "underdog_home": false,
       "favorite_spread": -3.5,
-      "favorite_pick_pct": 43,
-      "underdog_pick_pct": 57,
+      "favorite_pick_pct": 50,
+      "underdog_pick_pct": 50,
       "espn_event_id": "401856691",
       "kickoff_utc": "2026-09-19T21:35:00+00:00"
     },
@@ -204,8 +204,8 @@
       "favorite_home": true,
       "underdog_home": false,
       "favorite_spread": -22.5,
-      "favorite_pick_pct": 83,
-      "underdog_pick_pct": 17,
+      "favorite_pick_pct": 96,
+      "underdog_pick_pct": 4,
       "espn_event_id": "401856690",
       "kickoff_utc": "2026-09-19T23:30:00+00:00"
     },
@@ -268,8 +268,8 @@
       "favorite_home": true,
       "underdog_home": false,
       "favorite_spread": -14.0,
-      "favorite_pick_pct": 83,
-      "underdog_pick_pct": 17,
+      "favorite_pick_pct": 90,
+      "underdog_pick_pct": 10,
       "espn_event_id": "401858458",
       "kickoff_utc": "2026-09-20T03:00:00+00:00"
     }
