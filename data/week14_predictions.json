@@ -1,7 +1,7 @@
 {
   "week": 14,
   "season": 2026,
-  "generated_at": "2026-12-04T01:25:23.253405+00:00",
+  "generated_at": "2026-12-04T02:44:51.787821+00:00",
   "source": "ESPN public completed-game scoreboard + Yahoo spread",
   "model": "Regularized scoring with market anchoring",
   "warning": "Uncalibrated model; no injuries, weather, or multi-AI analysis. Do not interpret displayed ATS percentages as validated probabilities.",
