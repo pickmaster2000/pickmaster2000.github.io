@@ -2,7 +2,7 @@
   "week": 1,
   "source": "Yahoo public Pick Distribution (Spread and Confidence)",
   "source_url": "https://football.fantasysports.yahoo.com/college/pickdistribution?type=sc&week=1",
-  "retrieved_at": "2026-12-04T12:18:30.839101+00:00",
+  "retrieved_at": "2026-12-04T18:10:44.753555+00:00",
   "games": [
     {
       "favorite": "East. Michigan",
@@ -83,8 +83,8 @@
       "favorite_home": true,
       "underdog_home": false,
       "favorite_spread": -10.0,
-      "favorite_pick_pct": 93,
-      "underdog_pick_pct": 7,
+      "favorite_pick_pct": 98,
+      "underdog_pick_pct": 2,
       "espn_event_id": "401862698",
       "kickoff_utc": "2026-09-05T18:00:00+00:00"
     },
@@ -105,8 +105,8 @@
       "favorite_home": true,
       "underdog_home": false,
       "favorite_spread": -24.5,
-      "favorite_pick_pct": 82,
-      "underdog_pick_pct": 18,
+      "favorite_pick_pct": 81,
+      "underdog_pick_pct": 19,
       "espn_event_id": "401858433",
       "kickoff_utc": "2026-09-05T19:30:00+00:00"
     },
@@ -116,8 +116,8 @@
       "favorite_home": true,
       "underdog_home": false,
       "favorite_spread": -7.5,
-      "favorite_pick_pct": 94,
-      "underdog_pick_pct": 6,
+      "favorite_pick_pct": 79,
+      "underdog_pick_pct": 21,
       "espn_event_id": "401856636",
       "kickoff_utc": "2026-09-05T19:30:00+00:00"
     },
@@ -127,8 +127,8 @@
       "favorite_home": true,
       "underdog_home": false,
       "favorite_spread": -7.5,
-      "favorite_pick_pct": 90,
-      "underdog_pick_pct": 10,
+      "favorite_pick_pct": 93,
+      "underdog_pick_pct": 7,
       "espn_event_id": "401856777",
       "kickoff_utc": "2026-09-05T19:30:00+00:00"
     },
@@ -149,8 +149,8 @@
       "favorite_home": true,
       "underdog_home": false,
       "favorite_spread": -31.5,
-      "favorite_pick_pct": 63,
-      "underdog_pick_pct": 37
+      "favorite_pick_pct": 65,
+      "underdog_pick_pct": 35
     },
     {
       "favorite": "Colorado St.",
@@ -158,8 +158,8 @@
       "favorite_home": true,
       "underdog_home": false,
       "favorite_spread": -3.5,
-      "favorite_pick_pct": 82,
-      "underdog_pick_pct": 18,
+      "favorite_pick_pct": 72,
+      "underdog_pick_pct": 28,
       "espn_event_id": "401860878",
       "kickoff_utc": "2026-09-05T22:00:00+00:00"
     },
@@ -169,8 +169,8 @@
       "favorite_home": true,
       "underdog_home": false,
       "favorite_spread": -12.5,
-      "favorite_pick_pct": 79,
-      "underdog_pick_pct": 21,
+      "favorite_pick_pct": 74,
+      "underdog_pick_pct": 26,
       "espn_event_id": "401858431",
       "kickoff_utc": "2026-09-06T00:00:00+00:00"
     },
@@ -209,8 +209,8 @@
       "favorite_home": false,
       "underdog_home": true,
       "favorite_spread": -2.5,
-      "favorite_pick_pct": 18,
-      "underdog_pick_pct": 82
+      "favorite_pick_pct": 8,
+      "underdog_pick_pct": 92
     },
     {
       "favorite": "UCLA",
@@ -240,8 +240,8 @@
       "favorite_home": true,
       "underdog_home": false,
       "favorite_spread": -6.5,
-      "favorite_pick_pct": 82,
-      "underdog_pick_pct": 18,
+      "favorite_pick_pct": 83,
+      "underdog_pick_pct": 17,
       "espn_event_id": "401856661",
       "kickoff_utc": "2026-09-06T23:30:00+00:00"
     },

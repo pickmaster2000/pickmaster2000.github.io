@@ -2,7 +2,7 @@
   "week": 4,
   "source": "Yahoo public Pick Distribution (Spread and Confidence)",
   "source_url": "https://football.fantasysports.yahoo.com/college/pickdistribution?type=sc&week=4",
-  "retrieved_at": "2026-12-04T12:18:31.682163+00:00",
+  "retrieved_at": "2026-12-04T18:10:46.383166+00:00",
   "games": [
     {
       "favorite": "Army",
@@ -153,8 +153,8 @@
       "favorite_home": true,
       "underdog_home": false,
       "favorite_spread": -10.0,
-      "favorite_pick_pct": 94,
-      "underdog_pick_pct": 6,
+      "favorite_pick_pct": 85,
+      "underdog_pick_pct": 15,
       "espn_event_id": "401858466",
       "kickoff_utc": "2026-09-26T21:00:00+00:00"
     },
@@ -175,8 +175,8 @@
       "favorite_home": true,
       "underdog_home": false,
       "favorite_spread": -12.5,
-      "favorite_pick_pct": 90,
-      "underdog_pick_pct": 10,
+      "favorite_pick_pct": 86,
+      "underdog_pick_pct": 14,
       "espn_event_id": "401856696",
       "kickoff_utc": "2026-09-26T23:10:00+00:00"
     },

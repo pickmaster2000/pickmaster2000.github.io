@@ -2,7 +2,7 @@
   "week": 14,
   "source": "Yahoo public Pick Distribution (Spread and Confidence)",
   "source_url": "https://football.fantasysports.yahoo.com/college/pickdistribution?type=sc&week=14",
-  "retrieved_at": "2026-12-04T12:18:34.604159+00:00",
+  "retrieved_at": "2026-12-04T18:10:51.904056+00:00",
   "games": [
     {
       "favorite": "Liberty",
@@ -10,8 +10,8 @@
       "favorite_home": true,
       "underdog_home": false,
       "favorite_spread": -13.5,
-      "favorite_pick_pct": 83,
-      "underdog_pick_pct": 17
+      "favorite_pick_pct": 82,
+      "underdog_pick_pct": 18
     },
     {
       "favorite": "Georgia Southern",
@@ -19,8 +19,8 @@
       "favorite_home": true,
       "underdog_home": false,
       "favorite_spread": -2.5,
-      "favorite_pick_pct": 75,
-      "underdog_pick_pct": 25
+      "favorite_pick_pct": 78,
+      "underdog_pick_pct": 22
     },
     {
       "favorite": "Utah",
@@ -28,8 +28,8 @@
       "favorite_home": true,
       "underdog_home": false,
       "favorite_spread": -2.5,
-      "favorite_pick_pct": 80,
-      "underdog_pick_pct": 20,
+      "favorite_pick_pct": 81,
+      "underdog_pick_pct": 19,
       "espn_event_id": "401869533",
       "kickoff_utc": "2026-12-05T01:00:00+00:00"
     },
@@ -39,8 +39,8 @@
       "favorite_home": true,
       "underdog_home": false,
       "favorite_spread": -17.0,
-      "favorite_pick_pct": 68,
-      "underdog_pick_pct": 32,
+      "favorite_pick_pct": 65,
+      "underdog_pick_pct": 35,
       "espn_event_id": "401869542",
       "kickoff_utc": "2026-12-05T01:00:00+00:00"
     },
@@ -59,8 +59,8 @@
       "favorite_home": true,
       "underdog_home": false,
       "favorite_spread": -3.5,
-      "favorite_pick_pct": 62,
-      "underdog_pick_pct": 38,
+      "favorite_pick_pct": 63,
+      "underdog_pick_pct": 37,
       "espn_event_id": "401858318",
       "kickoff_utc": "2026-12-05T17:00:00+00:00"
     },
@@ -70,8 +70,8 @@
       "favorite_home": false,
       "underdog_home": true,
       "favorite_spread": -7.5,
-      "favorite_pick_pct": 53,
-      "underdog_pick_pct": 47,
+      "favorite_pick_pct": 54,
+      "underdog_pick_pct": 46,
       "espn_event_id": "401869536",
       "kickoff_utc": "2026-12-05T17:00:00+00:00"
     },
@@ -81,8 +81,8 @@
       "favorite_home": true,
       "underdog_home": false,
       "favorite_spread": -9.5,
-      "favorite_pick_pct": 74,
-      "underdog_pick_pct": 26,
+      "favorite_pick_pct": 73,
+      "underdog_pick_pct": 27,
       "espn_event_id": "401869545",
       "kickoff_utc": "2026-12-05T21:00:00+00:00"
     },
@@ -92,8 +92,8 @@
       "favorite_home": true,
       "underdog_home": false,
       "favorite_spread": -14.0,
-      "favorite_pick_pct": 68,
-      "underdog_pick_pct": 32,
+      "favorite_pick_pct": 65,
+      "underdog_pick_pct": 35,
       "espn_event_id": "401869534",
       "kickoff_utc": "2026-12-06T01:00:00+00:00"
     },
@@ -103,8 +103,8 @@
       "favorite_home": true,
       "underdog_home": false,
       "favorite_spread": -7.0,
-      "favorite_pick_pct": 49,
-      "underdog_pick_pct": 51,
+      "favorite_pick_pct": 52,
+      "underdog_pick_pct": 48,
       "espn_event_id": "401869532",
       "kickoff_utc": "2026-12-06T01:00:00+00:00"
     }
