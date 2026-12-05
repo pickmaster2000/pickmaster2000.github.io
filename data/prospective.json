@@ -1,15 +1,15 @@
 {
   "season": 2026,
-  "generated_at": "2026-12-05T17:57:45.510188+00:00",
+  "generated_at": "2026-12-05T23:55:19.618692+00:00",
   "method": "First-captured pre-kickoff Yahoo public spread and contemporaneous model pick, scored using final ESPN results",
   "notice": "Forward-tracked evidence, NOT a claim of profitable performance. Public Yahoo lines may differ from private contest lines. Low sample sizes are unreliable.",
   "total": {
-    "wins": 36,
+    "wins": 38,
     "losses": 38,
     "pushes": 1,
-    "pending": 5,
+    "pending": 3,
     "unmatched": 0,
-    "win_pct_excluding_pushes": 48.6
+    "win_pct_excluding_pushes": 50.0
   },
   "weeks": {
     "12": {
@@ -28,19 +28,19 @@
       "pushes": 0
     },
     "14": {
-      "wins": 1,
+      "wins": 3,
       "losses": 1,
       "pushes": 0
     }
   },
   "by_signal": {
     "watchlist": {
-      "wins": 3,
+      "wins": 4,
       "losses": 8,
       "pushes": 0
     },
     "weak_lean": {
-      "wins": 33,
+      "wins": 34,
       "losses": 30,
       "pushes": 1
     }
@@ -48,11 +48,11 @@
   "same_games_baselines": {
     "always_favorite": {
       "wins": 36,
-      "losses": 38,
+      "losses": 40,
       "pushes": 1
     },
     "always_underdog": {
-      "wins": 38,
+      "wins": 40,
       "losses": 36,
       "pushes": 1
     }

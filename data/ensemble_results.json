@@ -1,50 +1,50 @@
 {
   "season": 2026,
-  "generated_at": "2026-12-05T17:57:55.184852+00:00",
+  "generated_at": "2026-12-05T23:55:24.833362+00:00",
   "method": "First-observed pregame three-model majority on Yahoo public spread; same matched games for main and underdog baseline",
   "warning": "Correlated models; no proven benefit. Results are only first captured prekickoff snapshots; public spreads may differ from Yahoo official contest lines.",
   "total": {
     "recorded": 80,
-    "pending": 5,
+    "pending": 3,
     "unmatched": 0,
-    "decided": 75
+    "decided": 77
   },
   "models": {
     "majority": {
-      "wins": 36,
+      "wins": 38,
       "losses": 38,
       "pushes": 1,
-      "win_pct_excluding_pushes": 48.6
+      "win_pct_excluding_pushes": 50.0
     },
     "incumbent": {
-      "wins": 36,
+      "wins": 38,
       "losses": 38,
       "pushes": 1,
-      "win_pct_excluding_pushes": 48.6
+      "win_pct_excluding_pushes": 50.0
     },
     "offense_defense": {
-      "wins": 34,
+      "wins": 36,
       "losses": 40,
       "pushes": 1,
-      "win_pct_excluding_pushes": 45.9
+      "win_pct_excluding_pushes": 47.4
     },
     "recent_form": {
-      "wins": 35,
+      "wins": 37,
       "losses": 39,
       "pushes": 1,
-      "win_pct_excluding_pushes": 47.3
+      "win_pct_excluding_pushes": 48.7
     },
     "always_underdog": {
-      "wins": 38,
+      "wins": 40,
       "losses": 36,
       "pushes": 1,
-      "win_pct_excluding_pushes": 51.4
+      "win_pct_excluding_pushes": 52.6
     },
     "unanimous": {
-      "wins": 25,
+      "wins": 27,
       "losses": 30,
       "pushes": 0,
-      "win_pct_excluding_pushes": 45.5
+      "win_pct_excluding_pushes": 47.4
     }
   },
   "completed": [
@@ -349,6 +349,12 @@
       "majority_result": "wins"
     },
     {
+      "week": 14,
+      "event_id": "401858318",
+      "agreement": "3 of 3",
+      "majority_result": "wins"
+    },
+    {
       "week": 11,
       "event_id": "401858518",
       "agreement": "2 of 3",
@@ -491,6 +497,12 @@
       "event_id": "401869533",
       "agreement": "2 of 3",
       "majority_result": "losses"
+    },
+    {
+      "week": 14,
+      "event_id": "401869536",
+      "agreement": "3 of 3",
+      "majority_result": "wins"
     },
     {
       "week": 14,
