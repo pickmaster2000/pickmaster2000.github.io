@@ -2,7 +2,7 @@
   "week": 1,
   "source": "Yahoo public Pick Distribution (Spread and Confidence)",
   "source_url": "https://football.fantasysports.yahoo.com/college/pickdistribution?type=sc&week=1",
-  "retrieved_at": "2026-12-05T12:02:18.222774+00:00",
+  "retrieved_at": "2026-12-05T15:03:37.750902+00:00",
   "games": [
     {
       "favorite": "East. Michigan",
@@ -83,8 +83,8 @@
       "favorite_home": true,
       "underdog_home": false,
       "favorite_spread": -10.0,
-      "favorite_pick_pct": 98,
-      "underdog_pick_pct": 2,
+      "favorite_pick_pct": 92,
+      "underdog_pick_pct": 8,
       "espn_event_id": "401862698",
       "kickoff_utc": "2026-09-05T18:00:00+00:00"
     },
@@ -116,8 +116,8 @@
       "favorite_home": true,
       "underdog_home": false,
       "favorite_spread": -7.5,
-      "favorite_pick_pct": 79,
-      "underdog_pick_pct": 21,
+      "favorite_pick_pct": 94,
+      "underdog_pick_pct": 6,
       "espn_event_id": "401856636",
       "kickoff_utc": "2026-09-05T19:30:00+00:00"
     },
@@ -127,8 +127,8 @@
       "favorite_home": true,
       "underdog_home": false,
       "favorite_spread": -7.5,
-      "favorite_pick_pct": 93,
-      "underdog_pick_pct": 7,
+      "favorite_pick_pct": 90,
+      "underdog_pick_pct": 10,
       "espn_event_id": "401856777",
       "kickoff_utc": "2026-09-05T19:30:00+00:00"
     },
@@ -149,8 +149,8 @@
       "favorite_home": true,
       "underdog_home": false,
       "favorite_spread": -31.5,
-      "favorite_pick_pct": 65,
-      "underdog_pick_pct": 35
+      "favorite_pick_pct": 82,
+      "underdog_pick_pct": 18
     },
     {
       "favorite": "Colorado St.",
@@ -158,8 +158,8 @@
       "favorite_home": true,
       "underdog_home": false,
       "favorite_spread": -3.5,
-      "favorite_pick_pct": 72,
-      "underdog_pick_pct": 28,
+      "favorite_pick_pct": 89,
+      "underdog_pick_pct": 11,
       "espn_event_id": "401860878",
       "kickoff_utc": "2026-09-05T22:00:00+00:00"
     },
@@ -209,8 +209,8 @@
       "favorite_home": false,
       "underdog_home": true,
       "favorite_spread": -2.5,
-      "favorite_pick_pct": 8,
-      "underdog_pick_pct": 92
+      "favorite_pick_pct": 27,
+      "underdog_pick_pct": 73
     },
     {
       "favorite": "UCLA",
@@ -240,8 +240,8 @@
       "favorite_home": true,
       "underdog_home": false,
       "favorite_spread": -6.5,
-      "favorite_pick_pct": 83,
-      "underdog_pick_pct": 17,
+      "favorite_pick_pct": 84,
+      "underdog_pick_pct": 16,
       "espn_event_id": "401856661",
       "kickoff_utc": "2026-09-06T23:30:00+00:00"
     },
