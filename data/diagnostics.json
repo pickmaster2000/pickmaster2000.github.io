@@ -1,14 +1,14 @@
 {
   "season": 2026,
-  "generated_at": "2026-12-05T23:55:18.086759+00:00",
+  "generated_at": "2026-12-07T12:17:46.880210+00:00",
   "warning": "Exploratory retrospective slices; Yahoo spreads may have changed after kickoff. Baselines use exactly the same matched games. Do not optimize parameters or claim predictive advantage from these samples.",
   "groups": {
     "all": {
-      "wins": 110,
-      "losses": 123,
+      "wins": 112,
+      "losses": 124,
       "pushes": 7,
-      "count": 240,
-      "win_pct_excluding_pushes": 47.2
+      "count": 243,
+      "win_pct_excluding_pushes": 47.5
     },
     "favorite": {
       "wins": 15,
@@ -18,11 +18,11 @@
       "win_pct_excluding_pushes": 32.6
     },
     "underdog": {
-      "wins": 95,
-      "losses": 92,
+      "wins": 97,
+      "losses": 93,
       "pushes": 5,
-      "count": 192,
-      "win_pct_excluding_pushes": 50.8
+      "count": 195,
+      "win_pct_excluding_pushes": 51.1
     },
     "home": {
       "wins": 63,
@@ -32,11 +32,11 @@
       "win_pct_excluding_pushes": 50.8
     },
     "away": {
-      "wins": 47,
-      "losses": 62,
+      "wins": 49,
+      "losses": 63,
       "pushes": 6,
-      "count": 115,
-      "win_pct_excluding_pushes": 43.1
+      "count": 118,
+      "win_pct_excluding_pushes": 43.8
     },
     "neutral_or_unknown": {
       "wins": 0,
@@ -46,32 +46,32 @@
       "win_pct_excluding_pushes": null
     },
     "baseline_always_favorite": {
-      "wins": 107,
-      "losses": 126,
+      "wins": 108,
+      "losses": 128,
       "pushes": 7,
-      "count": 240,
-      "win_pct_excluding_pushes": 45.9
+      "count": 243,
+      "win_pct_excluding_pushes": 45.8
     },
     "baseline_always_underdog": {
-      "wins": 126,
-      "losses": 107,
+      "wins": 128,
+      "losses": 108,
       "pushes": 7,
-      "count": 240,
-      "win_pct_excluding_pushes": 54.1
+      "count": 243,
+      "win_pct_excluding_pushes": 54.2
     },
     "watchlist": {
-      "wins": 33,
+      "wins": 35,
       "losses": 40,
       "pushes": 1,
-      "count": 74,
-      "win_pct_excluding_pushes": 45.2
+      "count": 76,
+      "win_pct_excluding_pushes": 46.7
     },
     "weak_lean": {
       "wins": 77,
-      "losses": 83,
+      "losses": 84,
       "pushes": 6,
-      "count": 166,
-      "win_pct_excluding_pushes": 48.1
+      "count": 167,
+      "win_pct_excluding_pushes": 47.8
     },
     "spread_under_7": {
       "wins": 53,
@@ -81,11 +81,11 @@
       "win_pct_excluding_pushes": 42.1
     },
     "spread_7_to_14": {
-      "wins": 46,
-      "losses": 33,
+      "wins": 48,
+      "losses": 34,
       "pushes": 5,
-      "count": 84,
-      "win_pct_excluding_pushes": 58.2
+      "count": 87,
+      "win_pct_excluding_pushes": 58.5
     },
     "spread_over_14": {
       "wins": 11,
@@ -102,11 +102,11 @@
       "win_pct_excluding_pushes": 40.4
     },
     "against_public_majority": {
-      "wins": 85,
-      "losses": 89,
+      "wins": 87,
+      "losses": 90,
       "pushes": 5,
-      "count": 179,
-      "win_pct_excluding_pushes": 48.9
+      "count": 182,
+      "win_pct_excluding_pushes": 49.2
     },
     "public_tied_or_unknown": {
       "wins": 2,
@@ -159,7 +159,7 @@
     },
     {
       "week": 14,
-      "evaluated": 4
+      "evaluated": 7
     }
   ]
 }

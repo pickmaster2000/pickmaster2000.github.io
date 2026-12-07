@@ -2,7 +2,7 @@
   "week": 14,
   "source": "Yahoo public Pick Distribution (Spread and Confidence)",
   "source_url": "https://football.fantasysports.yahoo.com/college/pickdistribution?type=sc&week=14",
-  "retrieved_at": "2026-12-05T23:55:11.724777+00:00",
+  "retrieved_at": "2026-12-07T12:17:39.385100+00:00",
   "games": [
     {
       "favorite": "Liberty",
@@ -81,8 +81,8 @@
       "favorite_home": true,
       "underdog_home": false,
       "favorite_spread": -9.5,
-      "favorite_pick_pct": 72,
-      "underdog_pick_pct": 28,
+      "favorite_pick_pct": 71,
+      "underdog_pick_pct": 29,
       "espn_event_id": "401869545",
       "kickoff_utc": "2026-12-05T21:00:00+00:00"
     },
@@ -103,8 +103,8 @@
       "favorite_home": true,
       "underdog_home": false,
       "favorite_spread": -7.0,
-      "favorite_pick_pct": 54,
-      "underdog_pick_pct": 46,
+      "favorite_pick_pct": 55,
+      "underdog_pick_pct": 45,
       "espn_event_id": "401869532",
       "kickoff_utc": "2026-12-06T01:00:00+00:00"
     }
