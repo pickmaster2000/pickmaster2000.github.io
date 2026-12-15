@@ -1,7 +1,7 @@
 {
   "week": 11,
   "season": 2026,
-  "generated_at": "2026-12-13T02:57:14.626912+00:00",
+  "generated_at": "2026-12-15T08:40:51.889070+00:00",
   "experimental": true,
   "disclaimer": "Three correlated statistical predictors using ESPN public scores; NOT three independent AI services. Retrospective predictions change on reruns; evaluate only immutable prekickoff snapshots.",
   "games": [
@@ -13,35 +13,14 @@
         "underdog_home": false,
         "favorite_spread": -3.5,
         "favorite_pick_pct": 75,
-        "underdog_pick_pct": 25,
-        "espn_event_id": "401858293",
-        "kickoff_utc": "2026-11-14T00:00:00+00:00"
+        "underdog_pick_pct": 25
       },
-      "espn_event_id": "401858293",
-      "kickoff_utc": "2026-11-14T00:00:00+00:00",
-      "votes": [
-        {
-          "model": "incumbent",
-          "pick": "Pittsburgh",
-          "canonical_pick": "pitt",
-          "edge_points": 0.58
-        },
-        {
-          "model": "offense_defense",
-          "pick": "Pittsburgh",
-          "canonical_pick": "pitt",
-          "edge_points": 0.93
-        },
-        {
-          "model": "recent_form",
-          "pick": "Florida St.",
-          "canonical_pick": "florida state",
-          "edge_points": 0.17
-        }
-      ],
-      "agreement": "2 of 3",
-      "majority_pick": "Pittsburgh",
-      "full_three_model_vote": true,
+      "espn_event_id": null,
+      "kickoff_utc": null,
+      "votes": [],
+      "agreement": "No votes",
+      "majority_pick": null,
+      "full_three_model_vote": false,
       "unanimous": false
     },
     {
@@ -51,36 +30,15 @@
         "favorite_home": false,
         "underdog_home": true,
         "favorite_spread": -9.5,
-        "favorite_pick_pct": 90,
-        "underdog_pick_pct": 10,
-        "espn_event_id": "401856860",
-        "kickoff_utc": "2026-11-14T03:15:00+00:00"
+        "favorite_pick_pct": 91,
+        "underdog_pick_pct": 9
       },
-      "espn_event_id": "401856860",
-      "kickoff_utc": "2026-11-14T03:15:00+00:00",
-      "votes": [
-        {
-          "model": "incumbent",
-          "pick": "Colorado",
-          "canonical_pick": "colorado",
-          "edge_points": 0.09
-        },
-        {
-          "model": "offense_defense",
-          "pick": "Houston",
-          "canonical_pick": "houston",
-          "edge_points": 0.45
-        },
-        {
-          "model": "recent_form",
-          "pick": "Colorado",
-          "canonical_pick": "colorado",
-          "edge_points": 1.43
-        }
-      ],
-      "agreement": "2 of 3",
-      "majority_pick": "Colorado",
-      "full_three_model_vote": true,
+      "espn_event_id": null,
+      "kickoff_utc": null,
+      "votes": [],
+      "agreement": "No votes",
+      "majority_pick": null,
+      "full_three_model_vote": false,
       "unanimous": false
     },
     {
@@ -91,36 +49,15 @@
         "underdog_home": true,
         "favorite_spread": -8.0,
         "favorite_pick_pct": 83,
-        "underdog_pick_pct": 17,
-        "espn_event_id": "401858520",
-        "kickoff_utc": "2026-11-14T17:00:00+00:00"
+        "underdog_pick_pct": 17
       },
-      "espn_event_id": "401858520",
-      "kickoff_utc": "2026-11-14T17:00:00+00:00",
-      "votes": [
-        {
-          "model": "incumbent",
-          "pick": "Maryland",
-          "canonical_pick": "maryland",
-          "edge_points": 0.86
-        },
-        {
-          "model": "offense_defense",
-          "pick": "Maryland",
-          "canonical_pick": "maryland",
-          "edge_points": 0.79
-        },
-        {
-          "model": "recent_form",
-          "pick": "Maryland",
-          "canonical_pick": "maryland",
-          "edge_points": 1.99
-        }
-      ],
-      "agreement": "3 of 3",
-      "majority_pick": "Maryland",
-      "full_three_model_vote": true,
-      "unanimous": true
+      "espn_event_id": null,
+      "kickoff_utc": null,
+      "votes": [],
+      "agreement": "No votes",
+      "majority_pick": null,
+      "full_three_model_vote": false,
+      "unanimous": false
     },
     {
       "game": {
@@ -130,36 +67,15 @@
         "underdog_home": false,
         "favorite_spread": -13.5,
         "favorite_pick_pct": 72,
-        "underdog_pick_pct": 28,
-        "espn_event_id": "401858296",
-        "kickoff_utc": "2026-11-14T17:00:00+00:00"
+        "underdog_pick_pct": 28
       },
-      "espn_event_id": "401858296",
-      "kickoff_utc": "2026-11-14T17:00:00+00:00",
-      "votes": [
-        {
-          "model": "incumbent",
-          "pick": "Duke",
-          "canonical_pick": "duke",
-          "edge_points": 1.63
-        },
-        {
-          "model": "offense_defense",
-          "pick": "Duke",
-          "canonical_pick": "duke",
-          "edge_points": 1.25
-        },
-        {
-          "model": "recent_form",
-          "pick": "Duke",
-          "canonical_pick": "duke",
-          "edge_points": 5.43
-        }
-      ],
-      "agreement": "3 of 3",
-      "majority_pick": "Duke",
-      "full_three_model_vote": true,
-      "unanimous": true
+      "espn_event_id": null,
+      "kickoff_utc": null,
+      "votes": [],
+      "agreement": "No votes",
+      "majority_pick": null,
+      "full_three_model_vote": false,
+      "unanimous": false
     },
     {
       "game": {
@@ -169,36 +85,15 @@
         "underdog_home": false,
         "favorite_spread": -3.0,
         "favorite_pick_pct": 47,
-        "underdog_pick_pct": 53,
-        "espn_event_id": "401856859",
-        "kickoff_utc": "2026-11-14T17:00:00+00:00"
+        "underdog_pick_pct": 53
       },
-      "espn_event_id": "401856859",
-      "kickoff_utc": "2026-11-14T17:00:00+00:00",
-      "votes": [
-        {
-          "model": "incumbent",
-          "pick": "Cincinnati",
-          "canonical_pick": "cincinnati",
-          "edge_points": 0.19
-        },
-        {
-          "model": "offense_defense",
-          "pick": "Cincinnati",
-          "canonical_pick": "cincinnati",
-          "edge_points": 0.21
-        },
-        {
-          "model": "recent_form",
-          "pick": "Cincinnati",
-          "canonical_pick": "cincinnati",
-          "edge_points": 0.99
-        }
-      ],
-      "agreement": "3 of 3",
-      "majority_pick": "Cincinnati",
-      "full_three_model_vote": true,
-      "unanimous": true
+      "espn_event_id": null,
+      "kickoff_utc": null,
+      "votes": [],
+      "agreement": "No votes",
+      "majority_pick": null,
+      "full_three_model_vote": false,
+      "unanimous": false
     },
     {
       "game": {
@@ -208,36 +103,15 @@
         "underdog_home": false,
         "favorite_spread": -12.5,
         "favorite_pick_pct": 51,
-        "underdog_pick_pct": 49,
-        "espn_event_id": "401858522",
-        "kickoff_utc": "2026-11-14T17:00:00+00:00"
+        "underdog_pick_pct": 49
       },
-      "espn_event_id": "401858522",
-      "kickoff_utc": "2026-11-14T17:00:00+00:00",
-      "votes": [
-        {
-          "model": "incumbent",
-          "pick": "Northwestern",
-          "canonical_pick": "northwestern",
-          "edge_points": 2.02
-        },
-        {
-          "model": "offense_defense",
-          "pick": "Northwestern",
-          "canonical_pick": "northwestern",
-          "edge_points": 1.52
-        },
-        {
-          "model": "recent_form",
-          "pick": "Northwestern",
-          "canonical_pick": "northwestern",
-          "edge_points": 3.33
-        }
-      ],
-      "agreement": "3 of 3",
-      "majority_pick": "Northwestern",
-      "full_three_model_vote": true,
-      "unanimous": true
+      "espn_event_id": null,
+      "kickoff_utc": null,
+      "votes": [],
+      "agreement": "No votes",
+      "majority_pick": null,
+      "full_three_model_vote": false,
+      "unanimous": false
     },
     {
       "game": {
@@ -247,36 +121,15 @@
         "underdog_home": false,
         "favorite_spread": -1.0,
         "favorite_pick_pct": 39,
-        "underdog_pick_pct": 61,
-        "espn_event_id": "401858301",
-        "kickoff_utc": "2026-11-14T17:00:00+00:00"
+        "underdog_pick_pct": 61
       },
-      "espn_event_id": "401858301",
-      "kickoff_utc": "2026-11-14T17:00:00+00:00",
-      "votes": [
-        {
-          "model": "incumbent",
-          "pick": "Wake Forest",
-          "canonical_pick": "wake forest",
-          "edge_points": 1.13
-        },
-        {
-          "model": "offense_defense",
-          "pick": "Wake Forest",
-          "canonical_pick": "wake forest",
-          "edge_points": 1.8
-        },
-        {
-          "model": "recent_form",
-          "pick": "Wake Forest",
-          "canonical_pick": "wake forest",
-          "edge_points": 1.98
-        }
-      ],
-      "agreement": "3 of 3",
-      "majority_pick": "Wake Forest",
-      "full_three_model_vote": true,
-      "unanimous": true
+      "espn_event_id": null,
+      "kickoff_utc": null,
+      "votes": [],
+      "agreement": "No votes",
+      "majority_pick": null,
+      "full_three_model_vote": false,
+      "unanimous": false
     },
     {
       "game": {
@@ -286,35 +139,14 @@
         "underdog_home": false,
         "favorite_spread": -13.5,
         "favorite_pick_pct": 60,
-        "underdog_pick_pct": 40,
-        "espn_event_id": "401858297",
-        "kickoff_utc": "2026-11-14T17:30:00+00:00"
+        "underdog_pick_pct": 40
       },
-      "espn_event_id": "401858297",
-      "kickoff_utc": "2026-11-14T17:30:00+00:00",
-      "votes": [
-        {
-          "model": "incumbent",
-          "pick": "Georgia Tech",
-          "canonical_pick": "georgia tech",
-          "edge_points": 1.08
-        },
-        {
-          "model": "offense_defense",
-          "pick": "Georgia Tech",
-          "canonical_pick": "georgia tech",
-          "edge_points": 0.85
-        },
-        {
-          "model": "recent_form",
-          "pick": "Clemson",
-          "canonical_pick": "clemson",
-          "edge_points": 1.02
-        }
-      ],
-      "agreement": "2 of 3",
-      "majority_pick": "Georgia Tech",
-      "full_three_model_vote": true,
+      "espn_event_id": null,
+      "kickoff_utc": null,
+      "votes": [],
+      "agreement": "No votes",
+      "majority_pick": null,
+      "full_three_model_vote": false,
       "unanimous": false
     },
     {
@@ -325,36 +157,15 @@
         "underdog_home": true,
         "favorite_spread": -13.5,
         "favorite_pick_pct": 73,
-        "underdog_pick_pct": 27,
-        "espn_event_id": "401858525",
-        "kickoff_utc": "2026-11-14T17:30:00+00:00"
+        "underdog_pick_pct": 27
       },
-      "espn_event_id": "401858525",
-      "kickoff_utc": "2026-11-14T17:30:00+00:00",
-      "votes": [
-        {
-          "model": "incumbent",
-          "pick": "Rutgers",
-          "canonical_pick": "rutgers",
-          "edge_points": 1.23
-        },
-        {
-          "model": "offense_defense",
-          "pick": "Rutgers",
-          "canonical_pick": "rutgers",
-          "edge_points": 0.94
-        },
-        {
-          "model": "recent_form",
-          "pick": "Rutgers",
-          "canonical_pick": "rutgers",
-          "edge_points": 4.2
-        }
-      ],
-      "agreement": "3 of 3",
-      "majority_pick": "Rutgers",
-      "full_three_model_vote": true,
-      "unanimous": true
+      "espn_event_id": null,
+      "kickoff_utc": null,
+      "votes": [],
+      "agreement": "No votes",
+      "majority_pick": null,
+      "full_three_model_vote": false,
+      "unanimous": false
     },
     {
       "game": {
@@ -364,35 +175,14 @@
         "underdog_home": true,
         "favorite_spread": -15.5,
         "favorite_pick_pct": 83,
-        "underdog_pick_pct": 17,
-        "espn_event_id": "401856889",
-        "kickoff_utc": "2026-11-14T17:45:00+00:00"
+        "underdog_pick_pct": 17
       },
-      "espn_event_id": "401856889",
-      "kickoff_utc": "2026-11-14T17:45:00+00:00",
-      "votes": [
-        {
-          "model": "incumbent",
-          "pick": "Vanderbilt",
-          "canonical_pick": "vanderbilt",
-          "edge_points": 0.39
-        },
-        {
-          "model": "offense_defense",
-          "pick": "Alabama",
-          "canonical_pick": "alabama",
-          "edge_points": 0.06
-        },
-        {
-          "model": "recent_form",
-          "pick": "Vanderbilt",
-          "canonical_pick": "vanderbilt",
-          "edge_points": 1.49
-        }
-      ],
-      "agreement": "2 of 3",
-      "majority_pick": "Vanderbilt",
-      "full_three_model_vote": true,
+      "espn_event_id": null,
+      "kickoff_utc": null,
+      "votes": [],
+      "agreement": "No votes",
+      "majority_pick": null,
+      "full_three_model_vote": false,
       "unanimous": false
     },
     {
@@ -403,35 +193,14 @@
         "underdog_home": false,
         "favorite_spread": -10.0,
         "favorite_pick_pct": 74,
-        "underdog_pick_pct": 26,
-        "espn_event_id": "401856862",
-        "kickoff_utc": "2026-11-14T19:00:00+00:00"
+        "underdog_pick_pct": 26
       },
-      "espn_event_id": "401856862",
-      "kickoff_utc": "2026-11-14T19:00:00+00:00",
-      "votes": [
-        {
-          "model": "incumbent",
-          "pick": "Kansas St.",
-          "canonical_pick": "kansas state",
-          "edge_points": 0.68
-        },
-        {
-          "model": "offense_defense",
-          "pick": "Kansas St.",
-          "canonical_pick": "kansas state",
-          "edge_points": 0.6
-        },
-        {
-          "model": "recent_form",
-          "pick": "TCU",
-          "canonical_pick": "tcu",
-          "edge_points": 0.87
-        }
-      ],
-      "agreement": "2 of 3",
-      "majority_pick": "Kansas St.",
-      "full_three_model_vote": true,
+      "espn_event_id": null,
+      "kickoff_utc": null,
+      "votes": [],
+      "agreement": "No votes",
+      "majority_pick": null,
+      "full_three_model_vote": false,
       "unanimous": false
     },
     {
@@ -442,36 +211,15 @@
         "underdog_home": true,
         "favorite_spread": -2.5,
         "favorite_pick_pct": 84,
-        "underdog_pick_pct": 16,
-        "espn_event_id": "401856888",
-        "kickoff_utc": "2026-11-14T20:00:00+00:00"
+        "underdog_pick_pct": 16
       },
-      "espn_event_id": "401856888",
-      "kickoff_utc": "2026-11-14T20:00:00+00:00",
-      "votes": [
-        {
-          "model": "incumbent",
-          "pick": "Tennessee",
-          "canonical_pick": "tennessee",
-          "edge_points": 0.06
-        },
-        {
-          "model": "offense_defense",
-          "pick": "Tennessee",
-          "canonical_pick": "tennessee",
-          "edge_points": 0.09
-        },
-        {
-          "model": "recent_form",
-          "pick": "Tennessee",
-          "canonical_pick": "tennessee",
-          "edge_points": 0.16
-        }
-      ],
-      "agreement": "3 of 3",
-      "majority_pick": "Tennessee",
-      "full_three_model_vote": true,
-      "unanimous": true
+      "espn_event_id": null,
+      "kickoff_utc": null,
+      "votes": [],
+      "agreement": "No votes",
+      "majority_pick": null,
+      "full_three_model_vote": false,
+      "unanimous": false
     },
     {
       "game": {
@@ -480,36 +228,15 @@
         "favorite_home": true,
         "underdog_home": false,
         "favorite_spread": -3.0,
-        "favorite_pick_pct": 88,
-        "underdog_pick_pct": 12,
-        "espn_event_id": "401856861",
-        "kickoff_utc": "2026-11-14T20:30:00+00:00"
+        "favorite_pick_pct": 87,
+        "underdog_pick_pct": 13
       },
-      "espn_event_id": "401856861",
-      "kickoff_utc": "2026-11-14T20:30:00+00:00",
-      "votes": [
-        {
-          "model": "incumbent",
-          "pick": "Kansas",
-          "canonical_pick": "kansas",
-          "edge_points": 0.2
-        },
-        {
-          "model": "offense_defense",
-          "pick": "Kansas",
-          "canonical_pick": "kansas",
-          "edge_points": 0.41
-        },
-        {
-          "model": "recent_form",
-          "pick": "West Virginia",
-          "canonical_pick": "west virginia",
-          "edge_points": 0.39
-        }
-      ],
-      "agreement": "2 of 3",
-      "majority_pick": "Kansas",
-      "full_three_model_vote": true,
+      "espn_event_id": null,
+      "kickoff_utc": null,
+      "votes": [],
+      "agreement": "No votes",
+      "majority_pick": null,
+      "full_three_model_vote": false,
       "unanimous": false
     },
     {
@@ -520,35 +247,14 @@
         "underdog_home": false,
         "favorite_spread": -7.5,
         "favorite_pick_pct": 44,
-        "underdog_pick_pct": 56,
-        "espn_event_id": "401858518",
-        "kickoff_utc": "2026-11-14T20:30:00+00:00"
+        "underdog_pick_pct": 56
       },
-      "espn_event_id": "401858518",
-      "kickoff_utc": "2026-11-14T20:30:00+00:00",
-      "votes": [
-        {
-          "model": "incumbent",
-          "pick": "Indiana",
-          "canonical_pick": "indiana",
-          "edge_points": 0.06
-        },
-        {
-          "model": "offense_defense",
-          "pick": "Indiana",
-          "canonical_pick": "indiana",
-          "edge_points": 0.3
-        },
-        {
-          "model": "recent_form",
-          "pick": "USC",
-          "canonical_pick": "usc",
-          "edge_points": 1.86
-        }
-      ],
-      "agreement": "2 of 3",
-      "majority_pick": "Indiana",
-      "full_three_model_vote": true,
+      "espn_event_id": null,
+      "kickoff_utc": null,
+      "votes": [],
+      "agreement": "No votes",
+      "majority_pick": null,
+      "full_three_model_vote": false,
       "unanimous": false
     },
     {
@@ -559,36 +265,15 @@
         "underdog_home": false,
         "favorite_spread": -11.0,
         "favorite_pick_pct": 80,
-        "underdog_pick_pct": 20,
-        "espn_event_id": "401858523",
-        "kickoff_utc": "2026-11-14T20:30:00+00:00"
+        "underdog_pick_pct": 20
       },
-      "espn_event_id": "401858523",
-      "kickoff_utc": "2026-11-14T20:30:00+00:00",
-      "votes": [
-        {
-          "model": "incumbent",
-          "pick": "Michigan",
-          "canonical_pick": "michigan",
-          "edge_points": 0.86
-        },
-        {
-          "model": "offense_defense",
-          "pick": "Michigan",
-          "canonical_pick": "michigan",
-          "edge_points": 0.25
-        },
-        {
-          "model": "recent_form",
-          "pick": "Michigan",
-          "canonical_pick": "michigan",
-          "edge_points": 0.44
-        }
-      ],
-      "agreement": "3 of 3",
-      "majority_pick": "Michigan",
-      "full_three_model_vote": true,
-      "unanimous": true
+      "espn_event_id": null,
+      "kickoff_utc": null,
+      "votes": [],
+      "agreement": "No votes",
+      "majority_pick": null,
+      "full_three_model_vote": false,
+      "unanimous": false
     },
     {
       "game": {
@@ -598,36 +283,15 @@
         "underdog_home": false,
         "favorite_spread": -15.5,
         "favorite_pick_pct": 81,
-        "underdog_pick_pct": 19,
-        "espn_event_id": "401856883",
-        "kickoff_utc": "2026-11-14T20:30:00+00:00"
+        "underdog_pick_pct": 19
       },
-      "espn_event_id": "401856883",
-      "kickoff_utc": "2026-11-14T20:30:00+00:00",
-      "votes": [
-        {
-          "model": "incumbent",
-          "pick": "Missouri",
-          "canonical_pick": "missouri",
-          "edge_points": 1.44
-        },
-        {
-          "model": "offense_defense",
-          "pick": "Missouri",
-          "canonical_pick": "missouri",
-          "edge_points": 1.02
-        },
-        {
-          "model": "recent_form",
-          "pick": "Missouri",
-          "canonical_pick": "missouri",
-          "edge_points": 1.2
-        }
-      ],
-      "agreement": "3 of 3",
-      "majority_pick": "Missouri",
-      "full_three_model_vote": true,
-      "unanimous": true
+      "espn_event_id": null,
+      "kickoff_utc": null,
+      "votes": [],
+      "agreement": "No votes",
+      "majority_pick": null,
+      "full_three_model_vote": false,
+      "unanimous": false
     },
     {
       "game": {
@@ -637,36 +301,15 @@
         "underdog_home": true,
         "favorite_spread": -2.5,
         "favorite_pick_pct": 75,
-        "underdog_pick_pct": 25,
-        "espn_event_id": "401856886",
-        "kickoff_utc": "2026-11-14T21:15:00+00:00"
+        "underdog_pick_pct": 25
       },
-      "espn_event_id": "401856886",
-      "kickoff_utc": "2026-11-14T21:15:00+00:00",
-      "votes": [
-        {
-          "model": "incumbent",
-          "pick": "Mississippi St.",
-          "canonical_pick": "mississippi state",
-          "edge_points": 1.42
-        },
-        {
-          "model": "offense_defense",
-          "pick": "Mississippi St.",
-          "canonical_pick": "mississippi state",
-          "edge_points": 1.52
-        },
-        {
-          "model": "recent_form",
-          "pick": "Mississippi St.",
-          "canonical_pick": "mississippi state",
-          "edge_points": 0.69
-        }
-      ],
-      "agreement": "3 of 3",
-      "majority_pick": "Mississippi St.",
-      "full_three_model_vote": true,
-      "unanimous": true
+      "espn_event_id": null,
+      "kickoff_utc": null,
+      "votes": [],
+      "agreement": "No votes",
+      "majority_pick": null,
+      "full_three_model_vote": false,
+      "unanimous": false
     },
     {
       "game": {
@@ -676,35 +319,14 @@
         "underdog_home": false,
         "favorite_spread": -3.0,
         "favorite_pick_pct": 77,
-        "underdog_pick_pct": 23,
-        "espn_event_id": "401856857",
-        "kickoff_utc": "2026-11-14T22:30:00+00:00"
+        "underdog_pick_pct": 23
       },
-      "espn_event_id": "401856857",
-      "kickoff_utc": "2026-11-14T22:30:00+00:00",
-      "votes": [
-        {
-          "model": "incumbent",
-          "pick": "UCF",
-          "canonical_pick": "ucf",
-          "edge_points": 0.91
-        },
-        {
-          "model": "offense_defense",
-          "pick": "UCF",
-          "canonical_pick": "ucf",
-          "edge_points": 1.11
-        },
-        {
-          "model": "recent_form",
-          "pick": "Arizona St.",
-          "canonical_pick": "arizona state",
-          "edge_points": 0.65
-        }
-      ],
-      "agreement": "2 of 3",
-      "majority_pick": "UCF",
-      "full_three_model_vote": true,
+      "espn_event_id": null,
+      "kickoff_utc": null,
+      "votes": [],
+      "agreement": "No votes",
+      "majority_pick": null,
+      "full_three_model_vote": false,
       "unanimous": false
     },
     {
@@ -715,36 +337,15 @@
         "underdog_home": false,
         "favorite_spread": -13.5,
         "favorite_pick_pct": 81,
-        "underdog_pick_pct": 19,
-        "espn_event_id": "401860914",
-        "kickoff_utc": "2026-11-14T23:00:00+00:00"
+        "underdog_pick_pct": 19
       },
-      "espn_event_id": "401860914",
-      "kickoff_utc": "2026-11-14T23:00:00+00:00",
-      "votes": [
-        {
-          "model": "incumbent",
-          "pick": "Oregon St.",
-          "canonical_pick": "oregon state",
-          "edge_points": 2.24
-        },
-        {
-          "model": "offense_defense",
-          "pick": "Oregon St.",
-          "canonical_pick": "oregon state",
-          "edge_points": 2.23
-        },
-        {
-          "model": "recent_form",
-          "pick": "Oregon St.",
-          "canonical_pick": "oregon state",
-          "edge_points": 1.21
-        }
-      ],
-      "agreement": "3 of 3",
-      "majority_pick": "Oregon St.",
-      "full_three_model_vote": true,
-      "unanimous": true
+      "espn_event_id": null,
+      "kickoff_utc": null,
+      "votes": [],
+      "agreement": "No votes",
+      "majority_pick": null,
+      "full_three_model_vote": false,
+      "unanimous": false
     },
     {
       "game": {
@@ -754,35 +355,14 @@
         "underdog_home": false,
         "favorite_spread": -3.5,
         "favorite_pick_pct": 77,
-        "underdog_pick_pct": 23,
-        "espn_event_id": "401856884",
-        "kickoff_utc": "2026-11-14T23:15:00+00:00"
+        "underdog_pick_pct": 23
       },
-      "espn_event_id": "401856884",
-      "kickoff_utc": "2026-11-14T23:15:00+00:00",
-      "votes": [
-        {
-          "model": "incumbent",
-          "pick": "Florida",
-          "canonical_pick": "florida",
-          "edge_points": 0.29
-        },
-        {
-          "model": "offense_defense",
-          "pick": "Florida",
-          "canonical_pick": "florida",
-          "edge_points": 0.39
-        },
-        {
-          "model": "recent_form",
-          "pick": "Kentucky",
-          "canonical_pick": "kentucky",
-          "edge_points": 1.11
-        }
-      ],
-      "agreement": "2 of 3",
-      "majority_pick": "Florida",
-      "full_three_model_vote": true,
+      "espn_event_id": null,
+      "kickoff_utc": null,
+      "votes": [],
+      "agreement": "No votes",
+      "majority_pick": null,
+      "full_three_model_vote": false,
       "unanimous": false
     },
     {
@@ -793,36 +373,15 @@
         "underdog_home": true,
         "favorite_spread": -3.5,
         "favorite_pick_pct": 34,
-        "underdog_pick_pct": 66,
-        "espn_event_id": "401858298",
-        "kickoff_utc": "2026-11-15T00:00:00+00:00"
+        "underdog_pick_pct": 66
       },
-      "espn_event_id": "401858298",
-      "kickoff_utc": "2026-11-15T00:00:00+00:00",
-      "votes": [
-        {
-          "model": "incumbent",
-          "pick": "N. Carolina",
-          "canonical_pick": "north carolina",
-          "edge_points": 0.83
-        },
-        {
-          "model": "offense_defense",
-          "pick": "N. Carolina",
-          "canonical_pick": "north carolina",
-          "edge_points": 0.85
-        },
-        {
-          "model": "recent_form",
-          "pick": "N. Carolina",
-          "canonical_pick": "north carolina",
-          "edge_points": 1.19
-        }
-      ],
-      "agreement": "3 of 3",
-      "majority_pick": "N. Carolina",
-      "full_three_model_vote": true,
-      "unanimous": true
+      "espn_event_id": null,
+      "kickoff_utc": null,
+      "votes": [],
+      "agreement": "No votes",
+      "majority_pick": null,
+      "full_three_model_vote": false,
+      "unanimous": false
     },
     {
       "game": {
@@ -832,35 +391,14 @@
         "underdog_home": false,
         "favorite_spread": -4.0,
         "favorite_pick_pct": 39,
-        "underdog_pick_pct": 61,
-        "espn_event_id": "401856885",
-        "kickoff_utc": "2026-11-15T00:30:00+00:00"
+        "underdog_pick_pct": 61
       },
-      "espn_event_id": "401856885",
-      "kickoff_utc": "2026-11-15T00:30:00+00:00",
-      "votes": [
-        {
-          "model": "incumbent",
-          "pick": "LSU",
-          "canonical_pick": "lsu",
-          "edge_points": 0.41
-        },
-        {
-          "model": "offense_defense",
-          "pick": "LSU",
-          "canonical_pick": "lsu",
-          "edge_points": 0.35
-        },
-        {
-          "model": "recent_form",
-          "pick": "Texas",
-          "canonical_pick": "texas",
-          "edge_points": 1.64
-        }
-      ],
-      "agreement": "2 of 3",
-      "majority_pick": "LSU",
-      "full_three_model_vote": true,
+      "espn_event_id": null,
+      "kickoff_utc": null,
+      "votes": [],
+      "agreement": "No votes",
+      "majority_pick": null,
+      "full_three_model_vote": false,
       "unanimous": false
     },
     {
@@ -871,36 +409,15 @@
         "underdog_home": false,
         "favorite_spread": -3.5,
         "favorite_pick_pct": 37,
-        "underdog_pick_pct": 63,
-        "espn_event_id": "401856863",
-        "kickoff_utc": "2026-11-15T02:30:00+00:00"
+        "underdog_pick_pct": 63
       },
-      "espn_event_id": "401856863",
-      "kickoff_utc": "2026-11-15T02:30:00+00:00",
-      "votes": [
-        {
-          "model": "incumbent",
-          "pick": "Oklahoma St.",
-          "canonical_pick": "oklahoma state",
-          "edge_points": 0.28
-        },
-        {
-          "model": "offense_defense",
-          "pick": "Oklahoma St.",
-          "canonical_pick": "oklahoma state",
-          "edge_points": 0.63
-        },
-        {
-          "model": "recent_form",
-          "pick": "Oklahoma St.",
-          "canonical_pick": "oklahoma state",
-          "edge_points": 1.9
-        }
-      ],
-      "agreement": "3 of 3",
-      "majority_pick": "Oklahoma St.",
-      "full_three_model_vote": true,
-      "unanimous": true
+      "espn_event_id": null,
+      "kickoff_utc": null,
+      "votes": [],
+      "agreement": "No votes",
+      "majority_pick": null,
+      "full_three_model_vote": false,
+      "unanimous": false
     },
     {
       "game": {
@@ -910,36 +427,15 @@
         "underdog_home": true,
         "favorite_spread": -2.5,
         "favorite_pick_pct": 80,
-        "underdog_pick_pct": 20,
-        "espn_event_id": "401856864",
-        "kickoff_utc": "2026-11-15T03:30:00+00:00"
+        "underdog_pick_pct": 20
       },
-      "espn_event_id": "401856864",
-      "kickoff_utc": "2026-11-15T03:30:00+00:00",
-      "votes": [
-        {
-          "model": "incumbent",
-          "pick": "Arizona",
-          "canonical_pick": "arizona",
-          "edge_points": 0.43
-        },
-        {
-          "model": "offense_defense",
-          "pick": "Arizona",
-          "canonical_pick": "arizona",
-          "edge_points": 0.2
-        },
-        {
-          "model": "recent_form",
-          "pick": "Arizona",
-          "canonical_pick": "arizona",
-          "edge_points": 1.56
-        }
-      ],
-      "agreement": "3 of 3",
-      "majority_pick": "Arizona",
-      "full_three_model_vote": true,
-      "unanimous": true
+      "espn_event_id": null,
+      "kickoff_utc": null,
+      "votes": [],
+      "agreement": "No votes",
+      "majority_pick": null,
+      "full_three_model_vote": false,
+      "unanimous": false
     },
     {
       "game": {
@@ -949,36 +445,15 @@
         "underdog_home": true,
         "favorite_spread": -1.5,
         "favorite_pick_pct": 69,
-        "underdog_pick_pct": 31,
-        "espn_event_id": "401856887",
-        "kickoff_utc": "2026-11-15T18:00:00+00:00"
+        "underdog_pick_pct": 31
       },
-      "espn_event_id": "401856887",
-      "kickoff_utc": "2026-11-15T18:00:00+00:00",
-      "votes": [
-        {
-          "model": "incumbent",
-          "pick": "Oklahoma",
-          "canonical_pick": "oklahoma",
-          "edge_points": 0.23
-        },
-        {
-          "model": "offense_defense",
-          "pick": "Oklahoma",
-          "canonical_pick": "oklahoma",
-          "edge_points": 0.32
-        },
-        {
-          "model": "recent_form",
-          "pick": "Oklahoma",
-          "canonical_pick": "oklahoma",
-          "edge_points": 1.04
-        }
-      ],
-      "agreement": "3 of 3",
-      "majority_pick": "Oklahoma",
-      "full_three_model_vote": true,
-      "unanimous": true
+      "espn_event_id": null,
+      "kickoff_utc": null,
+      "votes": [],
+      "agreement": "No votes",
+      "majority_pick": null,
+      "full_three_model_vote": false,
+      "unanimous": false
     }
   ]
 }

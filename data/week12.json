@@ -2,7 +2,7 @@
   "week": 12,
   "source": "Yahoo public Pick Distribution (Spread and Confidence)",
   "source_url": "https://football.fantasysports.yahoo.com/college/pickdistribution?type=sc&week=12",
-  "retrieved_at": "2026-12-13T02:56:42.762535+00:00",
+  "retrieved_at": "2026-12-15T08:40:43.520968+00:00",
   "games": [
     {
       "favorite": "UCF",
@@ -11,9 +11,7 @@
       "underdog_home": false,
       "favorite_spread": -2.5,
       "favorite_pick_pct": 68,
-      "underdog_pick_pct": 32,
-      "espn_event_id": "401856869",
-      "kickoff_utc": "2026-11-20T23:00:00+00:00"
+      "underdog_pick_pct": 32
     },
     {
       "favorite": "Duke",
@@ -22,9 +20,7 @@
       "underdog_home": false,
       "favorite_spread": -13.5,
       "favorite_pick_pct": 51,
-      "underdog_pick_pct": 49,
-      "espn_event_id": "401858303",
-      "kickoff_utc": "2026-11-21T00:30:00+00:00"
+      "underdog_pick_pct": 49
     },
     {
       "favorite": "Toledo",
@@ -33,9 +29,7 @@
       "underdog_home": false,
       "favorite_spread": -16.0,
       "favorite_pick_pct": 76,
-      "underdog_pick_pct": 24,
-      "espn_event_id": "401866468",
-      "kickoff_utc": "2026-11-21T00:30:00+00:00"
+      "underdog_pick_pct": 24
     },
     {
       "favorite": "Air Force",
@@ -44,9 +38,7 @@
       "underdog_home": false,
       "favorite_spread": -23.0,
       "favorite_pick_pct": 46,
-      "underdog_pick_pct": 54,
-      "espn_event_id": "401864545",
-      "kickoff_utc": "2026-11-21T01:00:00+00:00"
+      "underdog_pick_pct": 54
     },
     {
       "favorite": "BYU",
@@ -55,9 +47,7 @@
       "underdog_home": true,
       "favorite_spread": -5.5,
       "favorite_pick_pct": 88,
-      "underdog_pick_pct": 12,
-      "espn_event_id": "401856866",
-      "kickoff_utc": "2026-11-21T17:00:00+00:00"
+      "underdog_pick_pct": 12
     },
     {
       "favorite": "Ohio St.",
@@ -66,9 +56,7 @@
       "underdog_home": true,
       "favorite_spread": -3.0,
       "favorite_pick_pct": 79,
-      "underdog_pick_pct": 21,
-      "espn_event_id": "401858531",
-      "kickoff_utc": "2026-11-21T17:00:00+00:00"
+      "underdog_pick_pct": 21
     },
     {
       "favorite": "Wisconsin",
@@ -77,9 +65,7 @@
       "underdog_home": true,
       "favorite_spread": -6.0,
       "favorite_pick_pct": 78,
-      "underdog_pick_pct": 22,
-      "espn_event_id": "401858533",
-      "kickoff_utc": "2026-11-21T17:00:00+00:00"
+      "underdog_pick_pct": 22
     },
     {
       "favorite": "Memphis",
@@ -88,9 +74,7 @@
       "underdog_home": true,
       "favorite_spread": -3.5,
       "favorite_pick_pct": 72,
-      "underdog_pick_pct": 28,
-      "espn_event_id": "401862834",
-      "kickoff_utc": "2026-11-21T17:00:00+00:00"
+      "underdog_pick_pct": 28
     },
     {
       "favorite": "Virginia",
@@ -99,9 +83,7 @@
       "underdog_home": false,
       "favorite_spread": -1.5,
       "favorite_pick_pct": 29,
-      "underdog_pick_pct": 71,
-      "espn_event_id": "401858305",
-      "kickoff_utc": "2026-11-21T17:30:00+00:00"
+      "underdog_pick_pct": 71
     },
     {
       "favorite": "Houston",
@@ -110,9 +92,7 @@
       "underdog_home": true,
       "favorite_spread": -8.5,
       "favorite_pick_pct": 63,
-      "underdog_pick_pct": 37,
-      "espn_event_id": "401856868",
-      "kickoff_utc": "2026-11-21T18:00:00+00:00"
+      "underdog_pick_pct": 37
     },
     {
       "favorite": "Iowa",
@@ -121,9 +101,7 @@
       "underdog_home": true,
       "favorite_spread": -8.5,
       "favorite_pick_pct": 68,
-      "underdog_pick_pct": 32,
-      "espn_event_id": "401858527",
-      "kickoff_utc": "2026-11-21T19:30:00+00:00"
+      "underdog_pick_pct": 32
     },
     {
       "favorite": "Florida St.",
@@ -132,9 +110,7 @@
       "underdog_home": false,
       "favorite_spread": -10.0,
       "favorite_pick_pct": 75,
-      "underdog_pick_pct": 25,
-      "espn_event_id": "401858304",
-      "kickoff_utc": "2026-11-21T20:30:00+00:00"
+      "underdog_pick_pct": 25
     },
     {
       "favorite": "UCLA",
@@ -143,9 +119,7 @@
       "underdog_home": true,
       "favorite_spread": -3.5,
       "favorite_pick_pct": 83,
-      "underdog_pick_pct": 17,
-      "espn_event_id": "401858528",
-      "kickoff_utc": "2026-11-21T20:30:00+00:00"
+      "underdog_pick_pct": 17
     },
     {
       "favorite": "Indiana",
@@ -154,9 +128,7 @@
       "underdog_home": true,
       "favorite_spread": -7.5,
       "favorite_pick_pct": 80,
-      "underdog_pick_pct": 20,
-      "espn_event_id": "401858535",
-      "kickoff_utc": "2026-11-21T20:30:00+00:00"
+      "underdog_pick_pct": 20
     },
     {
       "favorite": "LSU",
@@ -165,9 +137,7 @@
       "underdog_home": true,
       "favorite_spread": -1.5,
       "favorite_pick_pct": 21,
-      "underdog_pick_pct": 79,
-      "espn_event_id": "401856754",
-      "kickoff_utc": "2026-11-21T20:30:00+00:00"
+      "underdog_pick_pct": 79
     },
     {
       "favorite": "Texas Tech",
@@ -176,9 +146,7 @@
       "underdog_home": true,
       "favorite_spread": -3.5,
       "favorite_pick_pct": 88,
-      "underdog_pick_pct": 12,
-      "espn_event_id": "401856871",
-      "kickoff_utc": "2026-11-21T20:30:00+00:00"
+      "underdog_pick_pct": 12
     },
     {
       "favorite": "Oklahoma",
@@ -187,9 +155,7 @@
       "underdog_home": false,
       "favorite_spread": -7.5,
       "favorite_pick_pct": 78,
-      "underdog_pick_pct": 22,
-      "espn_event_id": "401856752",
-      "kickoff_utc": "2026-11-21T20:45:00+00:00"
+      "underdog_pick_pct": 22
     },
     {
       "favorite": "Miami (FL)",
@@ -198,9 +164,7 @@
       "underdog_home": false,
       "favorite_spread": -20.5,
       "favorite_pick_pct": 68,
-      "underdog_pick_pct": 32,
-      "espn_event_id": "401858302",
-      "kickoff_utc": "2026-11-22T00:00:00+00:00"
+      "underdog_pick_pct": 32
     },
     {
       "favorite": "UNLV",
@@ -218,9 +182,7 @@
       "underdog_home": false,
       "favorite_spread": -5.5,
       "favorite_pick_pct": 36,
-      "underdog_pick_pct": 64,
-      "espn_event_id": "401856751",
-      "kickoff_utc": "2026-11-22T00:30:00+00:00"
+      "underdog_pick_pct": 64
     },
     {
       "favorite": "Georgia",
@@ -229,9 +191,7 @@
       "underdog_home": true,
       "favorite_spread": -16.5,
       "favorite_pick_pct": 77,
-      "underdog_pick_pct": 23,
-      "espn_event_id": "401856753",
-      "kickoff_utc": "2026-11-22T00:30:00+00:00"
+      "underdog_pick_pct": 23
     },
     {
       "favorite": "Notre Dame",
@@ -240,9 +200,7 @@
       "underdog_home": false,
       "favorite_spread": -20.5,
       "favorite_pick_pct": 70,
-      "underdog_pick_pct": 30,
-      "espn_event_id": "401858307",
-      "kickoff_utc": "2026-11-22T00:30:00+00:00"
+      "underdog_pick_pct": 30
     },
     {
       "favorite": "Utah",
@@ -251,9 +209,7 @@
       "underdog_home": true,
       "favorite_spread": -7.0,
       "favorite_pick_pct": 88,
-      "underdog_pick_pct": 12,
-      "espn_event_id": "401856872",
-      "kickoff_utc": "2026-11-22T02:00:00+00:00"
+      "underdog_pick_pct": 12
     },
     {
       "favorite": "Oklahoma St.",
@@ -262,9 +218,7 @@
       "underdog_home": true,
       "favorite_spread": -3.0,
       "favorite_pick_pct": 72,
-      "underdog_pick_pct": 28,
-      "espn_event_id": "401856870",
-      "kickoff_utc": "2026-11-22T03:30:00+00:00"
+      "underdog_pick_pct": 28
     },
     {
       "favorite": "Oregon St.",
@@ -273,9 +227,7 @@
       "underdog_home": false,
       "favorite_spread": -9.5,
       "favorite_pick_pct": 88,
-      "underdog_pick_pct": 12,
-      "espn_event_id": "401860919",
-      "kickoff_utc": "2026-11-22T03:30:00+00:00"
+      "underdog_pick_pct": 12
     }
   ],
   "note": "Public pick percentages are not ATS probabilities. Public games may differ from your Yahoo group."

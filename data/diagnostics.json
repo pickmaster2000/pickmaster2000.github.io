@@ -1,42 +1,42 @@
 {
   "season": 2026,
-  "generated_at": "2026-12-13T02:56:59.018576+00:00",
+  "generated_at": "2026-12-15T08:40:48.153280+00:00",
   "warning": "Exploratory retrospective slices; Yahoo spreads may have changed after kickoff. Baselines use exactly the same matched games. Do not optimize parameters or claim predictive advantage from these samples.",
   "groups": {
     "all": {
-      "wins": 112,
-      "losses": 124,
-      "pushes": 7,
-      "count": 243,
-      "win_pct_excluding_pushes": 47.5
+      "wins": 0,
+      "losses": 0,
+      "pushes": 0,
+      "count": 0,
+      "win_pct_excluding_pushes": null
     },
     "favorite": {
-      "wins": 15,
-      "losses": 31,
-      "pushes": 2,
-      "count": 48,
-      "win_pct_excluding_pushes": 32.6
+      "wins": 0,
+      "losses": 0,
+      "pushes": 0,
+      "count": 0,
+      "win_pct_excluding_pushes": null
     },
     "underdog": {
-      "wins": 97,
-      "losses": 93,
-      "pushes": 5,
-      "count": 195,
-      "win_pct_excluding_pushes": 51.1
+      "wins": 0,
+      "losses": 0,
+      "pushes": 0,
+      "count": 0,
+      "win_pct_excluding_pushes": null
     },
     "home": {
-      "wins": 63,
-      "losses": 61,
-      "pushes": 1,
-      "count": 125,
-      "win_pct_excluding_pushes": 50.8
+      "wins": 0,
+      "losses": 0,
+      "pushes": 0,
+      "count": 0,
+      "win_pct_excluding_pushes": null
     },
     "away": {
-      "wins": 49,
-      "losses": 63,
-      "pushes": 6,
-      "count": 118,
-      "win_pct_excluding_pushes": 43.8
+      "wins": 0,
+      "losses": 0,
+      "pushes": 0,
+      "count": 0,
+      "win_pct_excluding_pushes": null
     },
     "neutral_or_unknown": {
       "wins": 0,
@@ -46,120 +46,75 @@
       "win_pct_excluding_pushes": null
     },
     "baseline_always_favorite": {
-      "wins": 108,
-      "losses": 128,
-      "pushes": 7,
-      "count": 243,
-      "win_pct_excluding_pushes": 45.8
-    },
-    "baseline_always_underdog": {
-      "wins": 128,
-      "losses": 108,
-      "pushes": 7,
-      "count": 243,
-      "win_pct_excluding_pushes": 54.2
-    },
-    "watchlist": {
-      "wins": 35,
-      "losses": 40,
-      "pushes": 1,
-      "count": 76,
-      "win_pct_excluding_pushes": 46.7
-    },
-    "weak_lean": {
-      "wins": 77,
-      "losses": 84,
-      "pushes": 6,
-      "count": 167,
-      "win_pct_excluding_pushes": 47.8
-    },
-    "spread_under_7": {
-      "wins": 53,
-      "losses": 73,
-      "pushes": 2,
-      "count": 128,
-      "win_pct_excluding_pushes": 42.1
-    },
-    "spread_7_to_14": {
-      "wins": 48,
-      "losses": 34,
-      "pushes": 5,
-      "count": 87,
-      "win_pct_excluding_pushes": 58.5
-    },
-    "spread_over_14": {
-      "wins": 11,
-      "losses": 17,
-      "pushes": 0,
-      "count": 28,
-      "win_pct_excluding_pushes": 39.3
-    },
-    "with_public_majority": {
-      "wins": 23,
-      "losses": 34,
-      "pushes": 2,
-      "count": 59,
-      "win_pct_excluding_pushes": 40.4
-    },
-    "against_public_majority": {
-      "wins": 87,
-      "losses": 90,
-      "pushes": 5,
-      "count": 182,
-      "win_pct_excluding_pushes": 49.2
-    },
-    "public_tied_or_unknown": {
-      "wins": 2,
+      "wins": 0,
       "losses": 0,
       "pushes": 0,
-      "count": 2,
-      "win_pct_excluding_pushes": 100.0
+      "count": 0,
+      "win_pct_excluding_pushes": null
+    },
+    "baseline_always_underdog": {
+      "wins": 0,
+      "losses": 0,
+      "pushes": 0,
+      "count": 0,
+      "win_pct_excluding_pushes": null
+    },
+    "watchlist": {
+      "wins": 0,
+      "losses": 0,
+      "pushes": 0,
+      "count": 0,
+      "win_pct_excluding_pushes": null
+    },
+    "weak_lean": {
+      "wins": 0,
+      "losses": 0,
+      "pushes": 0,
+      "count": 0,
+      "win_pct_excluding_pushes": null
+    },
+    "spread_under_7": {
+      "wins": 0,
+      "losses": 0,
+      "pushes": 0,
+      "count": 0,
+      "win_pct_excluding_pushes": null
+    },
+    "spread_7_to_14": {
+      "wins": 0,
+      "losses": 0,
+      "pushes": 0,
+      "count": 0,
+      "win_pct_excluding_pushes": null
+    },
+    "spread_over_14": {
+      "wins": 0,
+      "losses": 0,
+      "pushes": 0,
+      "count": 0,
+      "win_pct_excluding_pushes": null
+    },
+    "with_public_majority": {
+      "wins": 0,
+      "losses": 0,
+      "pushes": 0,
+      "count": 0,
+      "win_pct_excluding_pushes": null
+    },
+    "against_public_majority": {
+      "wins": 0,
+      "losses": 0,
+      "pushes": 0,
+      "count": 0,
+      "win_pct_excluding_pushes": null
+    },
+    "public_tied_or_unknown": {
+      "wins": 0,
+      "losses": 0,
+      "pushes": 0,
+      "count": 0,
+      "win_pct_excluding_pushes": null
     }
   },
-  "weeks": [
-    {
-      "week": 4,
-      "evaluated": 22
-    },
-    {
-      "week": 5,
-      "evaluated": 24
-    },
-    {
-      "week": 6,
-      "evaluated": 24
-    },
-    {
-      "week": 7,
-      "evaluated": 22
-    },
-    {
-      "week": 8,
-      "evaluated": 24
-    },
-    {
-      "week": 9,
-      "evaluated": 23
-    },
-    {
-      "week": 10,
-      "evaluated": 24
-    },
-    {
-      "week": 11,
-      "evaluated": 25
-    },
-    {
-      "week": 12,
-      "evaluated": 24
-    },
-    {
-      "week": 13,
-      "evaluated": 24
-    },
-    {
-      "week": 14,
-      "evaluated": 7
-    }
-  ]
+  "weeks": []
 }
