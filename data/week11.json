@@ -2,7 +2,7 @@
   "week": 11,
   "source": "Yahoo public Pick Distribution (Spread and Confidence)",
   "source_url": "https://football.fantasysports.yahoo.com/college/pickdistribution?type=sc&week=11",
-  "retrieved_at": "2026-12-15T08:40:43.211328+00:00",
+  "retrieved_at": "2026-12-17T17:13:50.339378+00:00",
   "games": [
     {
       "favorite": "Pittsburgh",
@@ -19,8 +19,8 @@
       "favorite_home": false,
       "underdog_home": true,
       "favorite_spread": -9.5,
-      "favorite_pick_pct": 91,
-      "underdog_pick_pct": 9
+      "favorite_pick_pct": 88,
+      "underdog_pick_pct": 12
     },
     {
       "favorite": "Wisconsin",
