@@ -2,7 +2,7 @@
   "week": 4,
   "source": "Yahoo public Pick Distribution (Spread and Confidence)",
   "source_url": "https://football.fantasysports.yahoo.com/college/pickdistribution?type=sc&week=4",
-  "retrieved_at": "2026-12-19T02:13:08.961409+00:00",
+  "retrieved_at": "2026-12-19T15:54:40.272062+00:00",
   "games": [
     {
       "favorite": "Army",
@@ -127,8 +127,8 @@
       "favorite_home": true,
       "underdog_home": false,
       "favorite_spread": -10.0,
-      "favorite_pick_pct": 84,
-      "underdog_pick_pct": 16
+      "favorite_pick_pct": 87,
+      "underdog_pick_pct": 13
     },
     {
       "favorite": "West Virginia",
@@ -145,8 +145,8 @@
       "favorite_home": true,
       "underdog_home": false,
       "favorite_spread": -12.5,
-      "favorite_pick_pct": 92,
-      "underdog_pick_pct": 8
+      "favorite_pick_pct": 89,
+      "underdog_pick_pct": 11
     },
     {
       "favorite": "Kansas St.",
