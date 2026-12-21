@@ -2,7 +2,7 @@
   "week": 8,
   "source": "Yahoo public Pick Distribution (Spread and Confidence)",
   "source_url": "https://football.fantasysports.yahoo.com/college/pickdistribution?type=sc&week=8",
-  "retrieved_at": "2026-12-20T01:56:50.256658+00:00",
+  "retrieved_at": "2026-12-21T20:15:33.675191+00:00",
   "games": [
     {
       "favorite": "Virginia",
@@ -163,8 +163,8 @@
       "favorite_home": false,
       "underdog_home": true,
       "favorite_spread": -13.0,
-      "favorite_pick_pct": 85,
-      "underdog_pick_pct": 15
+      "favorite_pick_pct": 92,
+      "underdog_pick_pct": 8
     },
     {
       "favorite": "Clemson",
