@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "generated_at": "2026-12-22T03:56:32.475722+00:00",
+  "generated_at": "2026-12-24T17:45:54.021088+00:00",
   "warning": "Exploratory retrospective slices; Yahoo spreads may have changed after kickoff. Baselines use exactly the same matched games. Do not optimize parameters or claim predictive advantage from these samples.",
   "groups": {
     "all": {

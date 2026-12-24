@@ -1,7 +1,7 @@
 {
   "week": 4,
   "season": 2026,
-  "generated_at": "2026-12-22T03:56:42.762411+00:00",
+  "generated_at": "2026-12-24T17:46:05.029863+00:00",
   "experimental": true,
   "disclaimer": "Three correlated statistical predictors using ESPN public scores; NOT three independent AI services. Retrospective predictions change on reruns; evaluate only immutable prekickoff snapshots.",
   "games": [
@@ -12,8 +12,8 @@
         "favorite_home": false,
         "underdog_home": true,
         "favorite_spread": -3.0,
-        "favorite_pick_pct": 84,
-        "underdog_pick_pct": 16
+        "favorite_pick_pct": 86,
+        "underdog_pick_pct": 14
       },
       "espn_event_id": null,
       "kickoff_utc": null,
@@ -246,8 +246,8 @@
         "favorite_home": true,
         "underdog_home": false,
         "favorite_spread": -10.0,
-        "favorite_pick_pct": 93,
-        "underdog_pick_pct": 7
+        "favorite_pick_pct": 88,
+        "underdog_pick_pct": 12
       },
       "espn_event_id": null,
       "kickoff_utc": null,
@@ -282,8 +282,8 @@
         "favorite_home": true,
         "underdog_home": false,
         "favorite_spread": -12.5,
-        "favorite_pick_pct": 88,
-        "underdog_pick_pct": 12
+        "favorite_pick_pct": 90,
+        "underdog_pick_pct": 10
       },
       "espn_event_id": null,
       "kickoff_utc": null,

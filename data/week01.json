@@ -2,7 +2,7 @@
   "week": 1,
   "source": "Yahoo public Pick Distribution (Spread and Confidence)",
   "source_url": "https://football.fantasysports.yahoo.com/college/pickdistribution?type=sc&week=1",
-  "retrieved_at": "2026-12-22T03:56:15.279831+00:00",
+  "retrieved_at": "2026-12-24T17:45:37.934628+00:00",
   "games": [
     {
       "favorite": "East. Michigan",
@@ -91,8 +91,8 @@
       "favorite_home": true,
       "underdog_home": false,
       "favorite_spread": -24.5,
-      "favorite_pick_pct": 100,
-      "underdog_pick_pct": 0
+      "favorite_pick_pct": 83,
+      "underdog_pick_pct": 17
     },
     {
       "favorite": "Auburn",
@@ -100,8 +100,8 @@
       "favorite_home": true,
       "underdog_home": false,
       "favorite_spread": -7.5,
-      "favorite_pick_pct": 97,
-      "underdog_pick_pct": 3
+      "favorite_pick_pct": 100,
+      "underdog_pick_pct": 0
     },
     {
       "favorite": "Cincinnati",
@@ -109,8 +109,8 @@
       "favorite_home": true,
       "underdog_home": false,
       "favorite_spread": -7.5,
-      "favorite_pick_pct": 95,
-      "underdog_pick_pct": 5
+      "favorite_pick_pct": 78,
+      "underdog_pick_pct": 22
     },
     {
       "favorite": "Oklahoma St.",
@@ -127,8 +127,8 @@
       "favorite_home": true,
       "underdog_home": false,
       "favorite_spread": -31.5,
-      "favorite_pick_pct": 74,
-      "underdog_pick_pct": 26
+      "favorite_pick_pct": 90,
+      "underdog_pick_pct": 10
     },
     {
       "favorite": "Colorado St.",
@@ -136,8 +136,8 @@
       "favorite_home": true,
       "underdog_home": false,
       "favorite_spread": -3.5,
-      "favorite_pick_pct": 82,
-      "underdog_pick_pct": 18
+      "favorite_pick_pct": 74,
+      "underdog_pick_pct": 26
     },
     {
       "favorite": "Northwestern",
@@ -145,8 +145,8 @@
       "favorite_home": true,
       "underdog_home": false,
       "favorite_spread": -12.5,
-      "favorite_pick_pct": 78,
-      "underdog_pick_pct": 22
+      "favorite_pick_pct": 95,
+      "underdog_pick_pct": 5
     },
     {
       "favorite": "LSU",
@@ -181,8 +181,8 @@
       "favorite_home": false,
       "underdog_home": true,
       "favorite_spread": -2.5,
-      "favorite_pick_pct": 16,
-      "underdog_pick_pct": 84
+      "favorite_pick_pct": 29,
+      "underdog_pick_pct": 71
     },
     {
       "favorite": "UCLA",
@@ -208,8 +208,8 @@
       "favorite_home": true,
       "underdog_home": false,
       "favorite_spread": -6.5,
-      "favorite_pick_pct": 84,
-      "underdog_pick_pct": 16
+      "favorite_pick_pct": 83,
+      "underdog_pick_pct": 17
     },
     {
       "favorite": "Notre Dame",
