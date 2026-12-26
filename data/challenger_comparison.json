@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "generated_at": "2026-12-26T16:52:02.632725+00:00",
+  "generated_at": "2026-12-26T18:57:03.604012+00:00",
   "status": "RETROSPECTIVE EXPLORATORY COMPARISON: NOT a real-time pregame backtest. This does not establish profitable predictive accuracy.",
   "limitation": "Historical Yahoo slate spreads may have been refreshed after kickoff; incumbent backfills may also reflect later model-code changes.",
   "models": {
