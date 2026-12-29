@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "generated_at": "2026-12-28T21:31:11.491468+00:00",
+  "generated_at": "2026-12-29T04:39:08.484364+00:00",
   "method": "Retrospective, prior-week-only model against available ESPN final scores and current public Yahoo snapshot spreads",
   "limitations": [
     "NOT a true point-in-time historical backtest. Yahoo snapshots may have been retrieved or updated after games occurred.",
